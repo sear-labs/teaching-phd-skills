@@ -1,5 +1,5 @@
 ---
-title: Mentoring an undergraduate
+title: Mentoring and handing off work
 channel: writing
 tier: year 3+
 milestone: M6
@@ -17,6 +17,11 @@ battery degradation models" — and reading it as the student's failure ten week
 nothing is finished. It was not. An unbounded task given to someone without the context to bound
 it themselves is a supervision failure, and it is entirely preventable by writing three things
 down before the handoff.
+
+An undergraduate is the usual case, not the only one. The same brief works for a new MS student,
+a research assistant, or a labmate picking up part of your project: anyone you hand a task to who
+does not have your context. If no undergraduate is working with you this year, do it with one of
+them.
 
 ## External material
 
@@ -37,11 +42,15 @@ Before the handoff, write:
 1. **A definition of done.** Not "understand X" — a thing that exists when it is finished, which
    you would recognise on sight.
 2. **A data path.** Exactly where the input is, and where output goes. This is where the
-   archetype from *Code folder structure* earns its keep.
+   archetype from *Preparing code: yours or inherited* earns its keep.
 3. **A checkpoint date** before the work is due, at which being off track is still recoverable.
    One is the minimum. On anything longer than a few weeks, agree a visible result at short
    intervals: a project that stalls quietly for months costs far more than one that fails early,
    and you are the one who has to notice.
+
+Any design decision you make while bounding the task (a scope cut, a data source, a threshold)
+also gets a line in the project's `DECISIONS.md` (Part 2c), so the person you hand it to can see
+what was decided, and why, and does not quietly reverse it.
 
 Hand it off. Let them work.
 
@@ -59,13 +68,14 @@ The task brief plus the retrospective, with the mentee's output linked.
 - [ ] Task brief contains a definition of done that names an artifact
 - [ ] Input and output paths specified, consistent with the repo archetype
 - [ ] A checkpoint date, before the deadline
+- [ ] Scope decisions made at the handoff logged in `DECISIONS.md`
 - [ ] Retrospective names at least two underspecified items
 - [ ] The mentee's actual output is linked
 - [ ] If they used git, their `.gitignore` was verified before their first commit
 
 ## Turning it in
 
-Submit it to the **S28 · Mentoring an undergraduate** assignment in Canvas. It is its own assignment, worth
+Submit it to the **S28 · Mentoring and handing off work** assignment in Canvas. It is its own assignment, worth
 50 points: 40 for the competency check above and 10 for the text-box write-up.
 **45 or better and you hold the skill permanently**; it does not repeat in a later
 semester. Below 45 the points still count toward the course, and you can try the skill

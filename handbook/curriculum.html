@@ -156,12 +156,12 @@
             <span>prereq: none</span></p>
           <div class="handin">
             <span class="hlab">You hand in</span>
-            <p>An <strong>.xlsx</strong> attached to the entry, plus a text-box write-up: raw sheet nothing writes to, transform sheet, one pivot, one chart with units, and your line-by-line annotation of the AI-written formula</p>
+            <p>An <strong>.xlsx</strong> attached to the entry, plus a text-box write-up: raw sheet nothing writes to, its run-log entry, transform sheet, one pivot, one chart with units, and your line-by-line annotation of the AI-written formula</p>
             <p class="where">Submitted to <strong>S01 &middot; Spreadsheet discipline</strong> in Canvas &mdash; 50 points; 45 or better and you hold it.</p>
           </div>
           <p class="why">Spreadsheets are where most lab data first lands and where most silent errors are born: a formula dragged one row short, a sort that moved one column and not its neighbours, a constant typed into a cell six months ago that nobody can now explain.</p>
-          <details><summary>It passes when &mdash; all 6 of these are true</summary>
-            <ul><li>Raw sheet exists and no formula writes to it</li><li>At least one named range used in a formula</li><li>No bare numeric constant inside a formula except 0, 1, and documented unit conversions</li><li>One pivot answering a stated question; one chart with axes labelled and units given</li><li>An AI-generated formula, with every argument annotated in the student&#x27;s own words</li><li>A deliberate break, with the prediction shown before the result</li></ul></details>
+          <details><summary>It passes when &mdash; all 7 of these are true</summary>
+            <ul><li>Raw sheet exists and no formula writes to it</li><li>A run-log entry for the raw data, written when it arrived: date, operator, source or instrument, settings or version, anything unusual</li><li>At least one named range used in a formula</li><li>No bare numeric constant inside a formula except 0, 1, and documented unit conversions</li><li>One pivot answering a stated question; one chart with axes labelled and units given</li><li>An AI-generated formula, with every argument annotated in the student&#x27;s own words</li><li>A deliberate break, with the prediction shown before the result</li></ul></details>
         </div>
       </article>
       <article class="skill" id="s02">
@@ -207,12 +207,12 @@
             <span>prereq: 15-imrad, 16-citation-verification</span></p>
           <div class="handin">
             <span class="hlab">You hand in</span>
-            <p>An <strong>Overleaf share link</strong> plus the <strong>compiled PDF</strong>, in the target journal&#x27;s own template, zero errors</p>
+            <p>An <strong>Overleaf share link</strong> plus the <strong>compiled PDF</strong>, in the official template of the document you are writing toward, zero errors</p>
             <p class="where">Submitted to <strong>S04 &middot; LaTeX and Overleaf</strong> in Canvas &mdash; 50 points; 45 or better and you hold it.</p>
           </div>
           <p class="why">Submissions stall on formatting, and they stall late — at the point where the science is done and the only thing between you and a submitted paper is a template you have never opened.</p>
           <details><summary>It passes when &mdash; all 5 of these are true</summary>
-            <ul><li>The template is the journal&#x27;s official one, named</li><li>Compiles with zero errors</li><li>Warnings read, and any overfull box in a figure or table resolved</li><li>Bibliography generated from a <code>.bib</code> file, not hand-written</li><li>Page count stated against the journal&#x27;s limit</li></ul></details>
+            <ul><li>The template is the official one for a named journal, conference or thesis</li><li>Compiles with zero errors</li><li>Warnings read, and any overfull box in a figure or table resolved</li><li>Bibliography generated from a <code>.bib</code> file, not hand-written</li><li>Page count stated against the stated limit</li></ul></details>
         </div>
       </article>
       <article class="skill" id="s05">
@@ -259,18 +259,18 @@
       <article class="skill" id="s07">
         <div class="num">07</div>
         <div class="sk">
-          <h3>Code folder structure</h3>
+          <h3>Preparing code: yours or inherited</h3>
           <p class="meta"><span class="ch ch-arithmetic">arithmetic</span>
-            <span>4 hours</span>
+            <span>6 hours</span>
             <span>prereq: 06-git-github</span></p>
           <div class="handin">
             <span class="hlab">You hand in</span>
-            <p>A <strong>repo URL</strong> plus <strong>one paragraph</strong> on what moved where, plus the <strong>two places</strong> you found the standard stricter than Wilson et al. and why</p>
-            <p class="where">Submitted to <strong>S07 &middot; Code folder structure</strong> in Canvas &mdash; 50 points; 45 or better and you hold it.</p>
+            <p>A <strong>repo URL</strong> plus <strong>one paragraph</strong> on what you changed and what you deliberately left alone, a <strong>formulation-to-code map</strong>, a list of what the code <strong>assumes</strong> that the formulation does not say, the <strong>decisions log</strong> with your lines in it, and the <strong>two places</strong> you found the standard stricter than Wilson et al.</p>
+            <p class="where">Submitted to <strong>S07 &middot; Preparing code: yours or inherited</strong> in Canvas &mdash; 50 points; 45 or better and you hold it.</p>
           </div>
           <p class="why">&quot;I cannot reproduce my own Chapter 3&quot; is the concrete failure this prevents, and it has a specific mechanism: processed data overwrote raw data, or a script&#x27;s output became its own input, and now there is no path back to the numbers in the draft.</p>
-          <details><summary>It passes when &mdash; all 5 of these are true</summary>
-            <ul><li>Repo layout matches the archetype</li><li>Nothing under the raw tier is written by any script (verify, do not assert)</li><li>README is usable by someone who has never seen the project</li><li>Two places the standard is stricter than Wilson et al., identified and explained</li><li>One file whose tier was a judgement call (raw or derived? <code>src/</code> or notebook?), with the reason you put it where you did</li></ul></details>
+          <details><summary>It passes when &mdash; all 10 of these are true</summary>
+            <ul><li>Repo layout matches the archetype</li><li>Nothing under the raw tier is written by any script (verify, do not assert)</li><li>README is usable by someone who has never seen the project</li><li>What you changed, and at least one thing you deliberately left alone, each with a reason</li><li>Every equation, constraint or step in the formulation mapped to a file and line, with every gap in either direction named</li><li>At least three assumptions the code makes that the formulation does not state, each located</li><li><code>DECISIONS.md</code> at the root in the standard&#x27;s format, with at least three new lines, one of them a decision you made</li><li>If the project captures measurements: every raw file has a sidecar, and a test shows the ingest refusing a file without one; otherwise, a note that none are captured</li><li>Two places the standard is stricter than Wilson et al., identified and explained</li><li>One file whose tier was a judgement call (raw or derived? <code>src/</code> or notebook?), with the reason you put it where you did</li></ul></details>
         </div>
       </article>
       <article class="skill" id="s08">
@@ -282,7 +282,7 @@
             <span>prereq: 07-code-folder-structure</span></p>
           <div class="handin">
             <span class="hlab">You hand in</span>
-            <p>A <strong>repo URL</strong> plus your partner&#x27;s <strong>run log, signed by them</strong> — what they ran, what broke, what they had to guess, and whether the figure reproduced</p>
+            <p>A <strong>repo URL</strong> plus your partner&#x27;s <strong>reproduction log, signed by them</strong> — what they ran, what broke, what they had to guess, and whether the figure reproduced</p>
             <p class="where">Submitted to <strong>S08 &middot; Reproducible environments</strong> in Canvas &mdash; 50 points; 45 or better and you hold it.</p>
           </div>
           <p class="why">There is exactly one test of whether an environment is reproducible, and it is not a file listing.</p>
@@ -303,8 +303,8 @@
             <p class="where">Submitted to <strong>S09 &middot; CLI agents and Claude Code</strong> in Canvas &mdash; 50 points; 45 or better and you hold it.</p>
           </div>
           <p class="why">An agent with filesystem access is fast, confident, and wrong often enough to matter — and a research repo is the most expensive place for that combination, because a plausible edit to an analysis script produces plausible numbers.</p>
-          <details><summary>It passes when &mdash; all 5 of these are true</summary>
-            <ul><li>Task stated in one sentence, timestamped before the session</li><li>Work done on a branch, not the default branch</li><li>The full diff is shown and was reviewed line by line</li><li>At least one thing the agent got wrong is recorded</li><li>Whatever check the repo already has (tests, an agreement assertion) still passes after the merge</li></ul></details>
+          <details><summary>It passes when &mdash; all 7 of these are true</summary>
+            <ul><li>Task stated in one sentence, timestamped before the session</li><li>Work done on a branch, not the default branch</li><li>The full diff is shown and was reviewed line by line</li><li>At least one thing the agent got wrong is recorded</li><li>The README&#x27;s AI-tools line names the tool, what it did, and who directed and reviewed it</li><li>Any design decision made in the session has a line in <code>DECISIONS.md</code>, or you state that none was made</li><li>Whatever check the repo already has (tests, an agreement assertion) still passes after the merge</li></ul></details>
         </div>
       </article>
     </section>
@@ -445,16 +445,16 @@
         <div class="sk">
           <h3>Research ethics and authorship</h3>
           <p class="meta"><span class="ch ch-writing">writing</span>
-            <span>2 hours</span>
+            <span>3 hours</span>
             <span>prereq: none</span></p>
           <div class="handin">
             <span class="hlab">You hand in</span>
-            <p><strong>A text-box entry</strong>: everyone who touched the paper, what it builds on and whose that is, CRediT roles per person, author vs. acknowledgement with reasons, the order, the corresponding author — plus proof you circulated it</p>
+            <p><strong>A text-box entry</strong>: everyone who touched the paper, what it builds on and whose that is, CRediT roles per person with a degree where shared, any AI tools and who directed them, author vs. acknowledgement with reasons, the order, the corresponding author, and the repository&#x27;s Contributions section — plus proof you circulated it</p>
             <p class="where">Submitted to <strong>S17 &middot; Research ethics and authorship</strong> in Canvas &mdash; 50 points; 45 or better and you hold it.</p>
           </div>
           <p class="why">Authorship disputes happen at submission, which is the one moment when they cannot be resolved calmly.</p>
-          <details><summary>It passes when &mdash; all 7 of these are true</summary>
-            <ul><li>Every contributor named, including students at other tiers</li><li>Anything the paper builds on (model, code, data) named, with what is theirs and what is yours</li><li>CRediT roles assigned per person</li><li>Author versus acknowledgement decided with a stated reason</li><li>Order justified in one sentence</li><li>Corresponding author named</li><li>Evidence of circulation</li></ul></details>
+          <details><summary>It passes when &mdash; all 10 of these are true</summary>
+            <ul><li>Every contributor named, including students at other tiers</li><li>Anything the paper builds on (model, code, data) named, with what is theirs and what is yours</li><li>CRediT roles assigned per person, with lead, equal or supporting wherever a role is shared</li><li>AI tools named with what each did and who directed and reviewed it; no tool holds a role</li><li>Funding named only as far as the funder permits</li><li>Author versus acknowledgement decided with a stated reason</li><li>Order justified in one sentence</li><li>Corresponding author named</li><li>The repository&#x27;s Contributions section written, agreeing with the paper&#x27;s statement, with no student named without agreement and no ID numbers</li><li>Evidence of circulation</li></ul></details>
         </div>
       </article>
       <article class="skill" id="s18">
@@ -529,7 +529,7 @@
           </div>
           <p class="why">Rebuttals fail in two directions and both lose the paper.</p>
           <details><summary>It passes when &mdash; all 5 of these are true</summary>
-            <ul><li>Every reviewer point has a row</li><li>Every claimed change is located by section or line</li><li>At least one point respectfully declined, with a reason rather than an apology</li><li>The revised draft actually contains the changes claimed — spot-checked against three rows</li><li>No unattached apologies</li></ul></details>
+            <ul><li>Every point in the critique has a row, whoever wrote it</li><li>Every claimed change is located by section or line</li><li>At least one point respectfully declined, with a reason rather than an apology</li><li>The revised draft actually contains the changes claimed — spot-checked against three rows</li><li>No unattached apologies</li></ul></details>
         </div>
       </article>
       <article class="skill" id="s22">
@@ -593,18 +593,18 @@
       <article class="skill" id="s25">
         <div class="num">25</div>
         <div class="sk">
-          <h3>Zenodo deposit</h3>
+          <h3>Deposit and DOI</h3>
           <p class="meta"><span class="ch ch-arithmetic">arithmetic</span>
             <span>2 hours</span>
             <span>prereq: 06-git-github, 07-code-folder-structure</span></p>
           <div class="handin">
             <span class="hlab">You hand in</span>
             <p>A <strong>Zenodo record URL</strong> — a tagged release archived, both DOIs placed where the standard says, and a <code>CITATION.cff</code> that parses</p>
-            <p class="where">Submitted to <strong>S25 &middot; Zenodo deposit</strong> in Canvas &mdash; 50 points; 45 or better and you hold it.</p>
+            <p class="where">Submitted to <strong>S25 &middot; Deposit and DOI</strong> in Canvas &mdash; 50 points; 45 or better and you hold it.</p>
           </div>
           <p class="why">A paper that says &quot;code available on request&quot; is a paper whose code will not be available in four years, because the student has graduated and the laptop is gone.</p>
           <details><summary>It passes when &mdash; all 6 of these are true</summary>
-            <ul><li>Record URL resolves and the archive contains the tagged release</li><li>Both DOIs present and placed per the standard</li><li><code>CITATION.cff</code> parses — the GitHub &quot;Cite this repository&quot; button appears</li><li>The paper&#x27;s data-availability statement cites the correct one of the two</li><li>One sentence on why the tagged release is the one a stranger should run, and what you left out of it</li><li>One sentence on when you are releasing relative to the paper, and why then</li></ul></details>
+            <ul><li>Record URL resolves and the archive contains the tagged release (or, for a release that is not code, the deposited files)</li><li>Both DOIs, or the repository&#x27;s equivalent, present and placed per the standard</li><li><code>CITATION.cff</code> parses — the GitHub &quot;Cite this repository&quot; button appears</li><li>The paper&#x27;s data-availability statement cites the correct one of the two</li><li>One sentence on why the tagged release is the one a stranger should run, and what you left out of it</li><li>One sentence on when you are releasing relative to the paper, and why then</li></ul></details>
         </div>
       </article>
       <article class="skill" id="s26">
@@ -633,29 +633,29 @@
             <span>prereq: 11-lit-review-gap, 15-imrad</span></p>
           <div class="handin">
             <span class="hlab">You hand in</span>
-            <p>A <strong>PDF within the call&#x27;s stated page limit</strong>: project summary under the headings the call requires with each research question and the answer you expect, and a broader-impacts section naming an activity, an audience, and how you would measure it</p>
+            <p>A <strong>PDF within a real document&#x27;s stated page limit</strong>: project summary under the headings that document requires, with each research question and the answer you expect, and an impact section naming an activity, an audience, and how you would measure it</p>
             <p class="where">Submitted to <strong>S27 &middot; Proposal writing fragments</strong> in Canvas &mdash; 50 points; 45 or better and you hold it.</p>
           </div>
           <p class="why">Writing a full proposal is not a course assignment — it is a months-long effort with a real deadline attached to somebody&#x27;s salary.</p>
           <details><summary>It passes when &mdash; all 6 of these are true</summary>
-            <ul><li>A real call is named, with its deadline</li><li>Within the stated page limit — verified, not estimated</li><li>Required headings present exactly as the call words them</li><li>Broader impacts names an activity, an audience, and a measure</li><li>Intellectual merit traceable to the <em>Literature review and gap-finding</em> gap statement</li><li>Each research question stated with the answer you expect, before any result supports it</li></ul></details>
+            <ul><li>A real document is named (call, prospectus, fellowship or sponsor request), with its deadline or your submission date</li><li>Within the stated page limit — verified, not estimated</li><li>Required headings present exactly as the document words them, or NSF&#x27;s, with that stated</li><li>The impact section names an activity, an audience, and a measure</li><li>Intellectual merit traceable to the <em>Literature review and gap-finding</em> gap statement</li><li>Each research question stated with the answer you expect, before any result supports it</li></ul></details>
         </div>
       </article>
       <article class="skill" id="s28">
         <div class="num">28</div>
         <div class="sk">
-          <h3>Mentoring an undergraduate</h3>
+          <h3>Mentoring and handing off work</h3>
           <p class="meta"><span class="ch ch-writing">writing</span>
             <span>ongoing, plus 2 hours to write up</span>
             <span>prereq: 07-code-folder-structure</span></p>
           <div class="handin">
             <span class="hlab">You hand in</span>
             <p>The <strong>task brief</strong> (definition of done, input and output paths, checkpoint date) plus your <strong>retrospective</strong> naming at least two things you left underspecified, with the mentee&#x27;s output linked</p>
-            <p class="where">Submitted to <strong>S28 &middot; Mentoring an undergraduate</strong> in Canvas &mdash; 50 points; 45 or better and you hold it.</p>
+            <p class="where">Submitted to <strong>S28 &middot; Mentoring and handing off work</strong> in Canvas &mdash; 50 points; 45 or better and you hold it.</p>
           </div>
           <p class="why">This lab runs three tiers, so PhD students supervise before anyone has asked whether they can.</p>
-          <details><summary>It passes when &mdash; all 6 of these are true</summary>
-            <ul><li>Task brief contains a definition of done that names an artifact</li><li>Input and output paths specified, consistent with the repo archetype</li><li>A checkpoint date, before the deadline</li><li>Retrospective names at least two underspecified items</li><li>The mentee&#x27;s actual output is linked</li><li>If they used git, their <code>.gitignore</code> was verified before their first commit</li></ul></details>
+          <details><summary>It passes when &mdash; all 7 of these are true</summary>
+            <ul><li>Task brief contains a definition of done that names an artifact</li><li>Input and output paths specified, consistent with the repo archetype</li><li>A checkpoint date, before the deadline</li><li>Scope decisions made at the handoff logged in <code>DECISIONS.md</code></li><li>Retrospective names at least two underspecified items</li><li>The mentee&#x27;s actual output is linked</li><li>If they used git, their <code>.gitignore</code> was verified before their first commit</li></ul></details>
         </div>
       </article>
     </section>

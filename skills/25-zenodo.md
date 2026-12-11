@@ -1,5 +1,5 @@
 ---
-title: Zenodo deposit
+title: Deposit and DOI
 channel: arithmetic
 tier: year 3+
 milestone: M6
@@ -25,6 +25,13 @@ The part students get wrong is not the deposit — Zenodo's GitHub
 integration is close to one click — it is which of the two DOIs goes where, and getting that
 backwards means your paper cites a moving target or your citation file pins a snapshot nobody
 should be citing.
+
+The lab deposits code on Zenodo, so the mechanic below uses it, but the skill is any persistent
+identifier. A dataset on Dryad or figshare, a preregistration on OSF, a thesis in your
+university's repository: each gives you a permanent, citable record, and most have their own
+version of the two-DOI distinction (figshare, for instance, adds `.v1`, `.v2` to a base DOI). If
+what you are releasing is not code, deposit it where your field expects, and find that
+repository's equivalent of the two DOIs before you cite it.
 
 ## External material
 
@@ -52,6 +59,9 @@ restated here — go and read it before you deposit, not after.
    **The licence does not make anyone cite you.** An MIT licence only requires keeping your
    copyright notice in copies of the code. What gets you cited is this file, the DOI, and the
    norm that using someone's work without citing it is plagiarism.
+   **This file is not the README's Contributions section.** `CITATION.cff` says whom to cite;
+   the Contributions section (Part 1) says who did what, and changing one does not change the
+   other.
 
 ## Deliverable
 
@@ -59,8 +69,8 @@ Zenodo record URL.
 
 ## Competency check
 
-- [ ] Record URL resolves and the archive contains the tagged release
-- [ ] Both DOIs present and placed per the standard
+- [ ] Record URL resolves and the archive contains the tagged release (or, for a release that is not code, the deposited files)
+- [ ] Both DOIs, or the repository's equivalent, present and placed per the standard
 - [ ] `CITATION.cff` parses — the GitHub "Cite this repository" button appears
 - [ ] The paper's data-availability statement cites the correct one of the two
 - [ ] One sentence on why the tagged release is the one a stranger should run, and what you left out of it
@@ -68,7 +78,7 @@ Zenodo record URL.
 
 ## Turning it in
 
-Submit it to the **S25 · Zenodo deposit** assignment in Canvas. It is its own assignment, worth
+Submit it to the **S25 · Deposit and DOI** assignment in Canvas. It is its own assignment, worth
 50 points: 40 for the competency check above and 10 for the text-box write-up.
 **45 or better and you hold the skill permanently**; it does not repeat in a later
 semester. Below 45 the points still count toward the course, and you can try the skill

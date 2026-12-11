@@ -117,8 +117,8 @@ these twenty-eight skills that cannot be undone afterwards.
 | Skill | Channel | Turn in as |
 |---|---|---|
 | [Git and GitHub](../skills/06-git-github.md) | arithmetic | repo URL + `git check-ignore -v` output |
-| [Code folder structure](../skills/07-code-folder-structure.md) | arithmetic | repo URL + what-moved paragraph |
-| [Reproducible environments](../skills/08-reproducible-environments.md) | arithmetic | repo URL + partner's signed run log |
+| [Preparing code: yours or inherited](../skills/07-code-folder-structure.md) | arithmetic | repo URL + change paragraph, formulation map, assumptions |
+| [Reproducible environments](../skills/08-reproducible-environments.md) | arithmetic | repo URL + partner's signed reproduction log |
 | [CLI agents and Claude Code](../skills/09-cli-agents.md) | arithmetic | transcript excerpt + accepted diff |
 
 ## M3 — Reading and Reasoning · *Year 1–2*
@@ -191,10 +191,10 @@ research because you scoped their first task properly.
 
 | Skill | Channel | Turn in as |
 |---|---|---|
-| [Zenodo deposit](../skills/25-zenodo.md) | arithmetic | record URL |
+| [Deposit and DOI](../skills/25-zenodo.md) | arithmetic | record URL |
 | [Research data management](../skills/26-research-data-management.md) | arithmetic | one-page data statement |
-| [Proposal writing fragments](../skills/27-proposal-fragments.md) | writing | PDF to the call's page limits |
-| [Mentoring an undergraduate](../skills/28-mentoring.md) | writing | task brief plus retrospective |
+| [Proposal writing fragments](../skills/27-proposal-fragments.md) | writing | PDF to the document's page limit |
+| [Mentoring and handing off work](../skills/28-mentoring.md) | writing | task brief plus retrospective |
 
 ---
 

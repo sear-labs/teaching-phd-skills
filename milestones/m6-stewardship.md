@@ -2,7 +2,7 @@
 title: Stewardship
 milestone: M6
 tier: Year 3+
-skills: Zenodo deposit, Research data management, Proposal writing fragments, Mentoring an undergraduate
+skills: Deposit and DOI, Research data management, Proposal writing fragments, Mentoring and handing off work
 ---
 
 # M6 — Stewardship
@@ -21,10 +21,10 @@ depositing, defending, or handing on.
 
 | Skill | Channel | Turn in as |
 |---|---|---|
-| Zenodo deposit | arithmetic | Zenodo record URL |
+| Deposit and DOI | arithmetic | Zenodo record URL |
 | Research data management | arithmetic | one-page data statement |
-| Proposal writing fragments | writing | PDF to the call's page limits |
-| Mentoring an undergraduate | writing | task brief + retrospective |
+| Proposal writing fragments | writing | PDF to the document's page limit |
+| Mentoring and handing off work | writing | task brief + retrospective |
 
 ### Ordering
 
