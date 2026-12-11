@@ -68,12 +68,12 @@ Zenodo record URL.
 
 ## Turning it in
 
-**This replaces your arithmetic entry for the week you do it.** Submit it to that week's
-**WA** assignment in Canvas — the same one you would have submitted anyway. It is not an
-extra piece of work on top of the log.
+Submit it to the **S25 · Zenodo deposit** assignment in Canvas. It is its own assignment, worth
+50 points: 40 for the competency check above and 10 for the text-box write-up.
+**45 or better and you hold the skill permanently**; it does not repeat in a later
+semester. Below 45 the points still count toward the course, and you can try the skill
+again in a later week. If the work is also part of your week, mention it in that
+week's research log as well.
 
 - **In the text box:** which DOI you would have used in the paper before reading the standard.
 - **You hand in:** A **Zenodo record URL** — a tagged release archived, both DOIs placed where the standard says, and a `CITATION.cff` that parses
-
-You do not submit anything to the milestone yet. When all four skills in **M6** are done, submit the **M6 — Stewardship** assignment, which is just
-an index saying which week each one went in.

@@ -10,56 +10,67 @@ behind each one.
 
 ## How this works
 
-You keep a weekly research log in three channels — **reading**, **writing**, **arithmetic**.
-That is graded every week and it is not going anywhere.
+In primary school the key skills are reading, writing and arithmetic. A PhD needs the same three,
+at a far higher level.
 
-A **skill** below is done *as* one week's log entry, not in addition to it. Pick one, do it on
-your own dissertation work, submit it in the channel it belongs to.
+- **Reading.** You are expected to read the most complicated technical material on Earth, learn
+  how to understand it, and critique it.
+- **Writing.** You must write about complicated ideas at every level of detail: precise enough
+  for experts in your field to critique you on fine points, and plain enough that someone reading
+  at a 10th-grade level understands the general concepts.
+- **Arithmetic.** The calculations under PhD work are no longer simple arithmetic. They are
+  advanced mathematics, computational work and physical experiments.
 
-A **milestone** is a group of related skills. When they are all in, you submit an index listing
-which week each went in. It is graded complete / redo. **Once you have passed a skill you never
-repeat it** — not this semester, not in year four.
+The course has four kinds of assignment. You are not expected to do all of them, or even most.
 
-Target two milestones a semester. Twenty-eight skills across six milestones takes three to four
-semesters, which puts you finished around the time you are proposing.
+| Assignment | Each | Offered | |
+|---|---|---|---|
+| **Weekly Research Log** | 50 | 15 weeks | 750 |
+| **Research Skills**, S01–S28 | 50 | 28 skills | 1,400 |
+| **Semester Reflection** | 100 | once | 100 |
+| **Presentation** | 100 | once | 100 |
 
-### What that looks like in practice
+**Aim for 1,000 points.** At the end of the semester the total is what decides pass or fail. A
+log every week plus the reflection and the presentation is 950; one skill on top of that is
+1,000. Canvas shows a percentage of everything offered, 2,350 points; ignore it and look at your
+points.
 
-The part that is easiest to get wrong is thinking a skill is something you hand in *separately*.
-It is not. Here is a whole milestone, start to finish.
+### The weekly research log (50 points)
 
-**Week 7.** You pick [Git and GitHub](../skills/06-git-github.md) from M2. You read the lesson,
-then spend an afternoon doing it **on your actual thesis repo** — writing the `.gitignore`,
-verifying it, making the first commit.
+One entry a week, about what you actually did. It has five parts, 10 points each:
 
-**Week 7, Tuesday night.** You open **WA7** in Canvas — the arithmetic entry you were going to
-submit anyway — and instead of writing about your week, you write about this. In the text box:
-what you nearly committed and did not, plus your repo URL and the pasted `git check-ignore -v`
-output. Submit. **WA7 is now done.** You did not submit anything extra, and there is nothing
-else to hand in this week.
+1. **Reflection** on the week and how it built your reading, writing and arithmetic.
+2. **Reading:** an annotated bibliography of what you read this week.
+3. **Writing:** samples of what you are writing. Rough drafts are fine.
+4. **Arithmetic:** a summary of the experiments you ran, simulations you ran, data you analyzed.
+5. **Supporting material:** the files, links, figures and output that back the entry up.
 
-**Weeks 9, 11 and 13.** Same thing for the other three M2 skills — code folder structure,
-reproducible environments, CLI agents — each one becoming that week's WA entry. They have to be
-different weeks; you cannot do all four in one.
+### The skills (50 points each)
 
-**Week 13, after the fourth.** *Now* you open the **M2 — Reproducible Code** assignment. It is
-an index, not new work. Four lines:
+Twenty-eight lessons, grouped below into six milestones. Each skill is its own assignment in
+Canvas, titled with its number and name (**S06 · Git and GitHub**). Pick one, read the lesson,
+do it **on your own dissertation work**, and submit it. It is graded 40 points against the
+lesson's competency check and 10 for the text-box write-up.
 
-```
-Git and GitHub            — WA7,  week of 6 Oct   — github.com/you/thesis
-Code folder structure     — WA9,  week of 20 Oct  — same repo
-Reproducible environments — WA11, week of 3 Nov   — run log attached
-CLI agents                — WA13, week of 17 Nov  — transcript in that entry
-```
+**45 or better and you hold the skill permanently**; you never repeat it, not this semester and
+not in year four. Below 45 the points still count toward the course, and you can try that skill
+again in a later week. A milestone is finished when you hold every skill in it. There is no
+milestone assignment.
 
-Plus one paragraph on which was hardest. Submit.
+The skill work is often part of your week anyway. If it is, mention it in that week's log too.
 
-**Then I grade it complete or redo.** Redo means one of the competency checks did not pass — I
-will say which, and you redo only that one skill, not the milestone. Once M2 is complete it is
-complete permanently.
+Twenty-eight skills take three to four semesters at a steady pace, which puts you finished around
+the time you are proposing.
 
-Every lesson ends with a **Turning it in** section that spells this out for that specific skill:
-which channel, what goes in the text box, what to attach.
+### The semester reflection and the presentation (100 points each)
+
+One reflection at the end of the semester, looking back across your logs and skills: what you
+can now do in reading, writing and arithmetic that you could not do when the semester
+started, and
+what comes next. One presentation of your research to the group.
+
+Every lesson ends with a **Turning it in** section that spells out what goes in the text box and
+what to attach for that skill.
 
 ### Two rules
 
@@ -136,7 +147,7 @@ Say that instead of the phrase. It is more impressive, and it is true.
 
 | Skill | Channel | Turn in as |
 |---|---|---|
-| [Reading and critiquing papers](../skills/10-critiquing-papers.md) | reading | WR entry, 300–500 words |
+| [Reading and critiquing papers](../skills/10-critiquing-papers.md) | reading | 300–500 words in the text box |
 | [Literature review and gap-finding](../skills/11-lit-review-gap.md) | reading | three candidate axes, the map, the gap |
 | [Logic and its failures](../skills/12-logic-and-fallacies.md) | reading | three worked examples |
 | [Claim, reason, evidence](../skills/13-claim-reason-evidence.md) | writing | one page |
@@ -159,7 +170,7 @@ same draft.
 ## M5 — The Review Cycle · *Year 3+*
 
 Everything between "the draft is finished" and "it is out in the world." You referee a labmate's
-Report Draft 1 and they referee yours; each of you then answers the review you received.
+draft and they referee yours; each of you then answers the review you received.
 
 | Skill | Channel | Turn in as |
 |---|---|---|
@@ -208,7 +219,7 @@ claim about how much future people matter; this is the page about that sort of t
 optional and belongs to no milestone. Solve the smallest version of your problem by hand,
 reproduce it in a spreadsheet, then switch your full model down until it has to agree. It is how
 this lab checks a model, including one an AI wrote for you. Best done before you build anything
-large; if you do it, it is one week's WA entry.
+large; if you do it, it goes in that week's research log.
 
 ## If you are brand new
 

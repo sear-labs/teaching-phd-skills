@@ -7,20 +7,30 @@ Canvas directly -- the next run overwrites it.
 
 What it creates
 ---------------
-    1 overview page   the 28-skill tracking table, generated from skills/ and
-                      milestones/ so it cannot drift out of sync with them
+    1 overview page   the course structure and the 28-skill table, generated from
+                      skills/, milestones/ and assignments/ so it cannot drift
     28 skill pages    one lesson package each
     3 companion pages the ungraded domain-knowledge pages, lab then discipline,
                       then the optional bonus lesson
-    6 assignments     the milestone gates, pass_fail, in their own group, no due dates
-    7 modules         Start Here + M1..M6, each holding its skill pages and its
-                      milestone assignment
+    45 assignments    from assignments/: 15 weekly research logs (50 each), 28 skills
+                      S01-S28 (50 each), the semester reflection (100), the
+                      presentation (100) -- 2,350 points against a 1,000 target,
+                      nothing dropped (Jones, 2026-12-04)
+    4 rubrics         one per assignment file, attached to every assignment it covers
+    8 modules         Start Here, Weekly Research Log, then M1..M6, each holding its
+                      skill pages and skill assignments
 
 Modules are created UNGATED on purpose: no prerequisites, no completion requirements,
 no sequential progress. A student picks any skill in any order. Canvas modules default
 to linear gating, which would lock a fourth-year student behind an Excel lesson.
 
 Idempotent: matches by title and updates in place, so re-running never duplicates.
+A rubric already attached to an assignment is left alone; delete it in Canvas first
+if the rubric file changed.
+
+Before 2026-12-04 skills went into WR/WW/WA log slots and six pass/fail milestone
+assignments gated them. Any assignment still in the old "Competency Milestones" group
+is unpublished on every run.
 
 Publishing
 ----------
@@ -29,9 +39,12 @@ updated invisible to students, which is what you want while drafting.
 
 Usage
 -----
-    python scripts/push_to_canvas.py --course 277913 --dry-run
-    python scripts/push_to_canvas.py --course 277913
-    python scripts/push_to_canvas.py --course 277913 --publish
+    python scripts/push_to_canvas.py --course 289280 --dry-run
+    python scripts/push_to_canvas.py --course 289280 --first-due 2027-01-26
+    python scripts/push_to_canvas.py --course 289280 --publish
+
+--first-due is optional: the date week 1's log is due (11:59 pm Central); each later
+week is seven days on. Without it the weekly logs have no due dates.
 
 Requires
 --------
@@ -52,9 +65,10 @@ from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
 HOST = "https://uta.instructure.com"
-MILESTONE_GROUP = "Competency Milestones"
-MILESTONE_POINTS = 5
+LEGACY_MILESTONE_GROUP = "Competency Milestones"
 OVERVIEW_TITLE = "Research Competency Milestones"
+TARGET_POINTS = 1000
+SUBMIT_TYPES = ["online_text_entry", "online_upload", "online_url"]
 
 # Ungraded companion pages, in the order a student should meet them: the lab's own
 # domain first, the wider discipline second, the optional bonus lesson last.
@@ -137,6 +151,26 @@ def load(kind):
     return out
 
 
+def load_assignment(stem):
+    """Read assignments/<stem>.md -> (meta, description_md, rubric).
+
+    The rubric is the '## Rubric' table: | Criterion | Points | What earns full marks |.
+    Everything above it is the assignment description.
+    """
+    meta, body = parse_front_matter(
+        (REPO / "assignments" / f"{stem}.md").read_text(encoding="utf-8"))
+    desc, _, table = body.partition("## Rubric")
+    rubric = []
+    for line in table.splitlines():
+        cells = [c.strip() for c in line.strip().strip("|").split("|")]
+        if len(cells) == 3 and cells[1].isdigit():
+            rubric.append((cells[0], int(cells[1]), cells[2]))
+    total = sum(p for _, p, _ in rubric)
+    if total != int(meta["points"]):
+        sys.exit(f"assignments/{stem}.md: rubric totals {total}, points says {meta['points']}")
+    return meta, desc.strip(), rubric
+
+
 # --------------------------------------------------------------------------- api
 
 class Canvas:
@@ -174,14 +208,20 @@ class Canvas:
 
     # -- assignment groups --
 
-    def ensure_group(self, name):
+    def find_group(self, name):
         for g in self.get_all("/assignment_groups"):
             if g["name"] == name:
                 return g["id"]
+        return None
+
+    def ensure_group(self, name, position):
+        gid = self.find_group(name)
+        if gid:
+            return gid
         if self.dry_run:
             print(f"  [dry-run] would create assignment group {name!r}")
             return None
-        g = self._req("POST", "/assignment_groups", {"name": name, "position": 6})
+        g = self._req("POST", "/assignment_groups", {"name": name, "position": position})
         print(f"  created assignment group {name!r} (id={g['id']})")
         return g["id"]
 
@@ -189,7 +229,11 @@ class Canvas:
 
     def upsert_page(self, title, body):
         """Create or update; returns the page slug so callers can link to it."""
-        existing = {p["title"]: p for p in self.get_all("/pages")}
+        # One listing per run: re-reading every page for every upsert made a full run
+        # take minutes. New pages are added to the cache as they are created.
+        if "pages" not in self._cache:
+            self._cache["pages"] = {p["title"]: p for p in self.get_all("/pages")}
+        existing = self._cache["pages"]
         payload = {"wiki_page": {
             "title": title, "body": body,
             "published": self.publish, "editing_roles": "teachers",
@@ -206,23 +250,30 @@ class Canvas:
             print(f"  [dry-run] would CREATE page {title!r}")
             return re.sub(r"[^a-z0-9]+", "-", title.lower()).strip("-")
         r = self._req("POST", "/pages", payload)
+        existing[title] = r
         print(f"  page  NEW  {title}")
         return r["url"]
 
     # -- assignments --
 
-    def upsert_assignment(self, name, body, group_id):
-        existing = {a["name"]: a for a in self.get_all("/assignments")}
+    def assignments(self):
+        if "assignments" not in self._cache:
+            self._cache["assignments"] = {a["name"]: a for a in self.get_all("/assignments")}
+        return self._cache["assignments"]
+
+    def upsert_assignment(self, name, body, group_id, points, due_at=None):
+        existing = self.assignments()
         payload = {"assignment": {
             "name": name,
             "description": body,
-            "submission_types": ["online_text_entry", "online_url"],
-            "grading_type": "pass_fail",
-            "points_possible": MILESTONE_POINTS,
+            "submission_types": SUBMIT_TYPES,
+            "grading_type": "points",
+            "points_possible": points,
             "assignment_group_id": group_id,
             "published": self.publish,
-            # No due date: milestones are self-paced by design.
         }}
+        if due_at:
+            payload["assignment"]["due_at"] = due_at
         if name in existing:
             aid = existing[name]["id"]
             if self.dry_run:
@@ -235,8 +286,47 @@ class Canvas:
             print(f"  [dry-run] would CREATE assignment {name!r}")
             return None
         a = self._req("POST", "/assignments", payload)
+        existing[name] = a
         print(f"  assn  NEW  {name}")
         return a["id"]
+
+    # -- rubrics --
+
+    def attach_rubric(self, title, rubric, assignment_ids):
+        """Create the rubric once and attach it, for grading, to each assignment.
+
+        An assignment that already has a rubric is skipped, so re-runs do not stack
+        copies. Canvas rewrites rubrics on save; read one back in the UI after a run.
+        """
+        fresh = {a["id"]: a for a in self.get_all("/assignments")}
+        # A dry run has no ids for assignments it has not created; count those as todo.
+        todo = [i for i in assignment_ids if not fresh.get(i, {}).get("rubric")]
+        if self.dry_run:
+            if todo:
+                print(f"  [dry-run] would attach rubric {title!r} to {len(todo)} assignment(s)")
+            return
+        if not todo:
+            print(f"  rubric      {title}: already attached everywhere")
+            return
+        criteria = {}
+        for n, (crit, pts, full) in enumerate(rubric):
+            criteria[str(n)] = {
+                "description": crit, "long_description": full, "points": pts,
+                "ratings": {"0": {"description": "Full marks", "points": pts},
+                            "1": {"description": "Partial", "points": pts // 2},
+                            "2": {"description": "Missing", "points": 0}},
+            }
+        assoc = {"association_type": "Assignment", "use_for_grading": True,
+                 "purpose": "grading"}
+        r = self._req("POST", "/rubrics", {
+            "rubric": {"title": title, "criteria": criteria, "free_form_criterion_comments": True},
+            "rubric_association": {**assoc, "association_id": todo[0]},
+        })
+        rid = r["rubric"]["id"]
+        for aid in todo[1:]:
+            self._req("POST", "/rubric_associations", {
+                "rubric_association": {**assoc, "rubric_id": rid, "association_id": aid}})
+        print(f"  rubric NEW  {title} -> {len(todo)} assignment(s)")
 
     # -- modules --
 
@@ -293,7 +383,7 @@ class Canvas:
                 pruned += 1
 
         # Enforce order. Canvas appends new items, so a skill added to an existing
-        # module lands after the milestone assignment rather than before it.
+        # module lands at the end rather than beside its lesson.
         #
         # Setting one item's position makes Canvas shift every other item, so a
         # cached position read before the loop is stale by the second iteration.
@@ -354,15 +444,17 @@ class Canvas:
             n += 1
         return n
 
-    def retire_orphan_milestones(self, keep_names, group_id):
-        """Unpublish milestone assignments and modules left behind by a rename.
+    def retire_orphan_milestones(self, keep_names):
+        """Unpublish the old milestone gate assignments, and modules left by a rename.
 
-        Renaming a milestone creates a new assignment and module; without this the old
-        pair stays published and students see the milestone twice.
+        Since 2026-12-04 a milestone has no assignment, so everything in the legacy
+        group goes. Renaming a milestone creates a new module; without this the old one
+        stays published and students see the milestone twice.
         """
         n = 0
+        group_id = self.find_group(LEGACY_MILESTONE_GROUP)
         for a in self.get_all("/assignments"):
-            if a.get("assignment_group_id") == group_id and a["name"] not in keep_names:
+            if group_id and a.get("assignment_group_id") == group_id and a["published"]:
                 if self.dry_run:
                     print(f"  [dry-run] would RETIRE assignment {a['name']!r}")
                 else:
@@ -384,23 +476,38 @@ class Canvas:
 
 # ---------------------------------------------------------------- content assembly
 
-def overview_markdown(skills, milestones, slugs, course):
-    """Build the tracking table from the source files so it cannot drift."""
+def overview_markdown(skills, milestones, slugs, course, offered):
+    """Build the course structure and tracking table from the source files.
+
+    offered: [(assignment, points each, how many)], from assignments/.
+    """
     by_ms = {}
     for _, meta, _ in skills:
         by_ms.setdefault(meta["milestone"], []).append(meta)
 
+    total = sum(each * n for _, each, n in offered)
     out = [
-        "There are **24 skills**, grouped into **6 milestones** of four skills each. "
-        "You choose which skill to work on and when. Each skill is submitted as one of your "
-        "ordinary weekly log entries — Reading (WR), Writing (WW), or Arithmetic (WA). "
-        "**There is no extra weekly work.** The skill replaces that week's entry; it does not "
-        "stack on top of it.",
+        "In primary school the key skills are reading, writing and arithmetic. A PhD needs the "
+        "same three at a far higher level: reading the most complicated technical material on "
+        "Earth and critiquing it; writing for experts and for a general reader alike; and "
+        "arithmetic that is now advanced math, computation and physical experiments.",
         "",
-        "When all four skills in a milestone are in, you submit the **milestone assignment**. "
-        "That submission is an index, not new work: list which week each skill went in, and "
-        "link the artifact. Graded complete / redo. One demonstration and the skill is yours "
-        "permanently — it does not repeat in a later semester.",
+        "| Assignment | Points each | Offered | Total |",
+        "|---|---|---|---|",
+    ]
+    out += [f"| {name} | {each} | {n} | {each * n:,} |" for name, each, n in offered]
+    out += [
+        f"| **All of it** | | | **{total:,}** |",
+        "",
+        f"**Aim for {TARGET_POINTS:,} points.** You are not expected to do all of these, or even "
+        "most. The total at the end of the semester decides pass or fail. Canvas shows a "
+        f"percentage of all {total:,} points offered; ignore it and look at your points.",
+        "",
+        "**Each skill is its own assignment**, titled with its number and name. It is graded 40 "
+        "points against the lesson's competency check and 10 for the text-box write-up. "
+        "**45 or better and you hold the skill permanently**; it does not repeat in a later "
+        "semester. Below 45 the points still count, and you can try again in a later week. "
+        "A milestone is finished when you hold every skill in it.",
         "",
         "**Click any skill name below for the full lesson** — why it exists, the external "
         "reading, the mechanic, and the exact checklist it is graded against.",
@@ -409,10 +516,6 @@ def overview_markdown(skills, milestones, slugs, course):
         "",
         "- **Everything is performed on your own dissertation work.** Not a sample repo, not a "
         "practice paper. Your actual thesis code, your actual draft, your actual data.",
-        "- **The four skills in a milestone must be submitted in four different weeks.** You "
-        "cannot bank them and dump them in week 14.",
-        "- **Target two milestones per semester.** At that pace the full set takes three to "
-        "four semesters.",
         "- **Where a skill is governed by the lab code standard, the lesson cites the Part and "
         "stops.** Go read the Part. The lesson will not summarise it for you, deliberately — a "
         "summary reads as complete and stops you looking. Standard: "
@@ -454,27 +557,41 @@ def skill_header(meta, course, milestone_titles):
         f"*Milestone {code} — {milestone_titles.get(code, '')} &middot; "
         f"{meta.get('channel','?')} channel &middot; {meta.get('tier','?')} &middot; "
         f"{meta.get('time','?')}*\n\n"
-        f"**Turn in as:** {meta.get('submit_as','see below')}\n\n"
+        f"**Turn in as:** {meta.get('submit_as','see below')}, to the "
+        f"**{meta.get('assignment','')}** assignment (50 points)\n\n"
         f"**Prerequisites:** {meta.get('prerequisites','none')}\n\n"
-        f"[&larr; All skills and milestones]"
+        f"[&larr; Course overview and all skills]"
         f"({HOST}/courses/{course}/pages/research-competency-milestones)\n\n---\n\n"
     )
 
 
-def milestone_links(mmeta, skills, slugs, course):
-    """The clickable lesson list injected into each milestone assignment."""
-    code = mmeta["milestone"]
-    rows = ["", "## The lessons", "",
-            "Each links to the full lesson, including the checklist it is graded against.", ""]
-    for _, s, _ in skills:
-        if s["milestone"] == code:
-            link = f"{HOST}/courses/{course}/pages/{slugs[s['title']]}"
-            rows.append(f"- [{s['title']}]({link}) — *{s['channel']}* — {s['submit_as']}")
-    rows.append("")
-    return "\n".join(rows)
+def skill_assignment_md(code, meta, slug, course, hold_at):
+    """The Canvas description for one skill's assignment: a pointer to the lesson."""
+    link = f"{HOST}/courses/{course}/pages/{slug}"
+    return (
+        f"**The lesson:** [{meta['title']}]({link}) — read it first; it holds the mechanic and "
+        f"the competency check this is graded against.\n\n"
+        f"**You hand in:** {meta.get('artifact') or meta.get('submit_as', 'see the lesson')}\n\n"
+        f"Graded out of 50: 40 for the competency check, 10 for the text-box write-up. "
+        f"**{hold_at} or better and you hold the skill permanently.** Below that the points "
+        f"still count, and you can try again in a later week.\n"
+    )
 
 
 # -------------------------------------------------------------------------- main
+
+def due_dates(first_due, count):
+    """Weekly due dates, 11:59 pm America/Chicago, as ISO strings with the right offset
+    for each date (the spring semester crosses the daylight-saving change)."""
+    if not first_due:
+        return [None] * count
+    from datetime import datetime, time, timedelta
+    from zoneinfo import ZoneInfo
+    d0 = datetime.strptime(first_due, "%Y-%m-%d").date()
+    tz = ZoneInfo("America/Chicago")
+    return [datetime.combine(d0 + timedelta(weeks=i), time(23, 59), tz).isoformat()
+            for i in range(count)]
+
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__,
@@ -483,11 +600,25 @@ def main():
     ap.add_argument("--dry-run", action="store_true", help="show what would change")
     ap.add_argument("--publish", action="store_true",
                     help="publish everything (visible to students)")
+    ap.add_argument("--first-due", metavar="YYYY-MM-DD",
+                    help="due date of week 1's research log; later weeks follow weekly")
     args = ap.parse_args()
 
     skills = load("skills")
     milestones = load("milestones")
     milestone_titles = {m["milestone"]: m["title"] for _, m, _ in milestones}
+    for f, meta, _ in skills:
+        meta["assignment"] = f"S{f.name[:2]} · {meta['title']}"
+
+    weekly, weekly_md, weekly_rubric = load_assignment("weekly-research-log")
+    skill_def, _, skill_rubric = load_assignment("research-skill")
+    refl, refl_md, refl_rubric = load_assignment("semester-reflection")
+    pres, pres_md, pres_rubric = load_assignment("presentation")
+    n_weeks = int(weekly["count"])
+    offered = [(weekly["title"], int(weekly["points"]), n_weeks),
+               ("Research Skills, S01–S28", int(skill_def["points"]), len(skills)),
+               (refl["title"], int(refl["points"]), 1),
+               (pres["title"], int(pres["points"]), 1)]
 
     canvas = Canvas(get_token(), args.course, args.dry_run, args.publish)
     print(f"Course {args.course}"
@@ -497,11 +628,10 @@ def main():
     # 0. Retire first, publish second. Unpublishing a Canvas module cascades to the
     # pages it contains -- so a skill that moved between milestones gets knocked down
     # if retirement runs last. Doing it first means the publishing pass repairs it.
-    group_id = canvas.ensure_group(MILESTONE_GROUP)
     keep_ms = {f"{m['milestone']} — {m['title']}" for _, m, _ in milestones}
     keep_sk = {f"Skill: {m['title']}" for _, m, _ in skills}
     print("\nRetiring superseded content:")
-    retired = canvas.retire_orphan_milestones(keep_ms, group_id)
+    retired = canvas.retire_orphan_milestones(keep_ms)
     retired += canvas.retire_orphan_skill_pages(keep_sk)
     retired += canvas.retire_pages_by_title(SUPERSEDED_PAGES)
     if not retired:
@@ -515,12 +645,11 @@ def main():
         html = md_to_html(skill_header(meta, args.course, milestone_titles) + body)
         slugs[title] = canvas.upsert_page(f"Skill: {title}", html)
 
-
     # 2. Overview page, plus the ungraded reading list.
     print("\nStandalone pages:")
     canvas.upsert_page(
         OVERVIEW_TITLE,
-        md_to_html(overview_markdown(skills, milestones, slugs, args.course)))
+        md_to_html(overview_markdown(skills, milestones, slugs, args.course, offered)))
 
     companions = []
     for stem, title in COMPANION_PAGES:
@@ -532,29 +661,60 @@ def main():
         body = body.split("\n", 1)[1] if body.startswith("# ") else body
         companions.append((canvas.upsert_page(title, md_to_html(body)), title))
 
-    # 3. Milestone assignments, with clickable lesson lists.
-    print(f"\nMilestone assignments ({len(milestones)}):")
-    assn_ids = {}
-    for _, meta, body in milestones:
-        name = f"{meta['milestone']} — {meta['title']}"
-        md = body + milestone_links(meta, skills, slugs, args.course)
-        assn_ids[meta["milestone"]] = canvas.upsert_assignment(name, md_to_html(md), group_id)
+    # 3. Assignments, one group per assignment file.
+    print("\nAssignment groups:")
+    gid = {d["group"]: canvas.ensure_group(d["group"], n)
+           for n, d in enumerate([weekly, skill_def, refl, pres], start=1)}
+
+    print(f"\nWeekly research logs ({n_weeks}):")
+    weekly_ids = []
+    for n, due in enumerate(due_dates(args.first_due, n_weeks), start=1):
+        name = weekly["name_format"].format(n=n)
+        weekly_ids.append((canvas.upsert_assignment(
+            name, md_to_html(weekly_md), gid[weekly["group"]], int(weekly["points"]), due),
+            name))
+
+    print(f"\nSkill assignments ({len(skills)}):")
+    skill_ids = {}
+    for _, meta, _ in skills:
+        md = skill_assignment_md(meta["assignment"], meta, slugs[meta["title"]],
+                                 args.course, skill_def["hold_at"])
+        skill_ids[meta["title"]] = canvas.upsert_assignment(
+            meta["assignment"], md_to_html(md), gid[skill_def["group"]],
+            int(skill_def["points"]))
+
+    print("\nReflection and presentation:")
+    refl_id = canvas.upsert_assignment(refl["title"], md_to_html(refl_md),
+                                       gid[refl["group"]], int(refl["points"]))
+    pres_id = canvas.upsert_assignment(pres["title"], md_to_html(pres_md),
+                                       gid[pres["group"]], int(pres["points"]))
+
+    print("\nRubrics:")
+    canvas.attach_rubric(weekly["title"], weekly_rubric, [i for i, _ in weekly_ids])
+    canvas.attach_rubric(skill_def["title"], skill_rubric, list(skill_ids.values()))
+    canvas.attach_rubric(refl["title"], refl_rubric, [refl_id])
+    canvas.attach_rubric(pres["title"], pres_rubric, [pres_id])
 
     # 4. Modules -- ungated filing cabinets, appended after the existing ones.
     print("\nModules:")
     base_pos = max([m["position"] for m in canvas.get_all("/modules")] or [0])
     start_items = [("Page", "research-competency-milestones", OVERVIEW_TITLE)]
     start_items += [("Page", slug, title) for slug, title in companions]
-    canvas.upsert_module(
-        "Competency Milestones — Start Here", base_pos + 1, start_items)
+    start_items += [("Assignment", i, t) for i, t in
+                    [(refl_id, refl["title"]), (pres_id, pres["title"])] if i]
+    canvas.upsert_module("Start Here", base_pos + 1, start_items)
+    canvas.upsert_module(weekly["title"], base_pos + 2,
+                         [("Assignment", i, t) for i, t in weekly_ids if i])
     for n, (_, meta, _) in enumerate(milestones, start=1):
         code = meta["milestone"]
-        items = [("Page", slugs[s["title"]], f"Skill: {s['title']}")
-                 for _, s, _ in skills if s["milestone"] == code]
-        if assn_ids.get(code):
-            items.append(("Assignment", assn_ids[code], f"{code} — {meta['title']}"))
-        canvas.upsert_module(f"{code} — {meta['title']}", base_pos + 1 + n, items)
-
+        items = []
+        for _, s, _ in skills:
+            if s["milestone"] != code:
+                continue
+            items.append(("Page", slugs[s["title"]], f"Skill: {s['title']}"))
+            if skill_ids.get(s["title"]):
+                items.append(("Assignment", skill_ids[s["title"]], s["assignment"]))
+        canvas.upsert_module(f"{code} — {meta['title']}", base_pos + 2 + n, items)
 
     if args.publish:
         print("\nPublished. Students can see all of it now.")

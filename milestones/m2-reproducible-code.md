@@ -2,8 +2,6 @@
 title: Reproducible Code
 milestone: M2
 tier: Year 1
-grading: complete / redo
-points: 5
 skills: Git and GitHub, Code folder structure, Reproducible environments, CLI agents and Claude Code
 ---
 
@@ -29,7 +27,7 @@ your code on their machine and got your number.**
 ### Order — this one is not optional
 
 **Git and GitHub comes first.** Git history is permanent, and a credential committed once is
-compromised regardless of what you do next. It is the only thing in the entire twenty-four-skill
+compromised regardless of what you do next. It is the only thing in the entire twenty-eight-skill
 curriculum that cannot be undone afterwards. Do not restructure a repo, run an agent on it, or
 hand it to a partner before the `.gitignore` is written and verified.
 
@@ -38,43 +36,15 @@ hand it to a partner before the `.gitignore` is written and verified.
 **Reproducible environments** requires a partner from this class. Arrange it early — your partner
 needs an hour on their own machine, and the skill cannot be completed alone.
 
-## How you turn this in
+## How the skills are graded
 
-**Nothing new gets made for this.** All four skills were already submitted as ordinary
-weekly log entries, each one replacing that week's WR, WW or WA. This submission just tells me
-where to find them.
+**A milestone is a group of related skills, not an assignment.** Each skill in it is its own
+50-point assignment in Canvas, titled with its number and name (for example **S06 · Git and
+GitHub**): 40 points for the lesson's competency check and 10 for the text-box write-up.
 
-**Paste this straight into the text box of this assignment.** No attachment is needed — the
-artifacts are already sitting in the weekly entries you link to.
+**45 or better and you hold the skill permanently**; it does not repeat in a later semester.
+Below 45 the points still count toward the course, and you can try that skill again in a later
+week. You have finished M2 when you hold every skill in it.
 
-One line per skill: the skill, which entry it went in, the week, and where the artifact is.
-
-```
-Git and GitHub              WA3   week of 8 Sep   github.com/you/thesis
-Code folder structure       WA5   week of 22 Sep  same repo, see README
-Reproducible environments   WA7   week of 6 Oct   attached to that entry
-CLI agents and Claude Code  WA9   week of 20 Oct  Overleaf link in that entry
-```
-
-Then **one paragraph, 150 words maximum**: which of the four was hardest, and why. Not
-what you did — you already wrote that. What was hard about it.
-
-That is the whole submission. It should take ten minutes.
-
-### How it is graded
-
-**Complete / redo.** Redo means one or more competency checks did not pass. I will name which
-skill and which check, and **you redo only that skill** — not the milestone, and not the others.
-A milestone marked complete is complete permanently; it does not repeat in a later semester.
-
-### Where to check what each skill needed
-
-[**The whole curriculum on one page**](https://sear-labs.github.io/teaching-phd-skills/handbook/curriculum.html) — every skill with the exact artifact it wanted
-and the checklist it was graded against. Use it to confirm you have everything before submitting.
-
-## Gate
-
-- [ ] All four skills submitted, each in a **different week**
-- [ ] Every competency check on every skill passes
-- [ ] The index gives a locatable entry and artifact for each
-- [ ] The reflection paragraph is present, and is about difficulty rather than activity
+[**The whole curriculum on one page**](https://sear-labs.github.io/teaching-phd-skills/handbook/curriculum.html) shows every skill with the exact artifact it wants
+and the checklist it is graded against.

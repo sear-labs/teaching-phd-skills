@@ -5,7 +5,7 @@ tier: year 1
 milestone: M2
 time: 3 hours
 prerequisites: 06-git-github, 02-ai-prompting
-submit_as: transcript excerpt plus the accepted diff, in a WA entry
+submit_as: transcript excerpt plus the accepted diff
 artifact: A **transcript excerpt** plus the **diff you accepted**, with your one-sentence task statement timestamped before the session began
 ---
 
@@ -43,7 +43,7 @@ it happens — it is a finding about the boundary of the tool, and it is worth m
 
 ## Deliverable
 
-Transcript excerpt plus the diff you accepted, in that week's WA entry.
+Transcript excerpt plus the diff you accepted.
 
 ## Competency check
 
@@ -55,12 +55,12 @@ Transcript excerpt plus the diff you accepted, in that week's WA entry.
 
 ## Turning it in
 
-**This replaces your arithmetic entry for the week you do it.** Submit it to that week's
-**WA** assignment in Canvas — the same one you would have submitted anyway. It is not an
-extra piece of work on top of the log.
+Submit it to the **S09 · CLI agents and Claude Code** assignment in Canvas. It is its own assignment, worth
+50 points: 40 for the competency check above and 10 for the text-box write-up.
+**45 or better and you hold the skill permanently**; it does not repeat in a later
+semester. Below 45 the points still count toward the course, and you can try the skill
+again in a later week. If the work is also part of your week, mention it in that
+week's research log as well.
 
 - **In the text box:** the one-sentence task, what it got wrong, and whether it actually saved time.
 - **You hand in:** A **transcript excerpt** plus the **diff you accepted**, with your one-sentence task statement timestamped before the session began
-
-You do not submit anything to the milestone yet. When all four skills in **M2** are done, submit the **M2 — Reproducible Code** assignment, which is just
-an index saying which week each one went in.

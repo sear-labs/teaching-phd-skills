@@ -2,8 +2,6 @@
 title: Reading and Reasoning
 milestone: M3
 tier: Year 1-2
-grading: complete / redo
-points: 5
 skills: Reading and critiquing papers, Literature review and gap-finding, Logic and its failures, Claim reason evidence, Saying exactly what you claim
 ---
 
@@ -51,7 +49,7 @@ Say that instead of the phrase. It is more impressive, and it is true.
 
 | Skill | Channel | Turn in as |
 |---|---|---|
-| Reading and critiquing papers | reading | WR entry, 300–500 words |
+| Reading and critiquing papers | reading | 300–500 words in the text box |
 | Literature review and gap-finding | reading | PDF: three candidate axes, the map, the gap |
 | Logic and its failures | reading | three worked examples |
 | Claim, reason, evidence | writing | one page |
@@ -66,44 +64,15 @@ You need some writing of your own for the last two. A conference paper, a propos
 chapter fragment is plenty; it does not have to be finished or good. If you have nothing at all
 written yet, take the three reading skills first and come back.
 
-## How you turn this in
+## How the skills are graded
 
-**Nothing new gets made for this.** All five skills were already submitted as ordinary
-weekly log entries, each one replacing that week's WR, WW or WA. This submission just tells me
-where to find them.
+**A milestone is a group of related skills, not an assignment.** Each skill in it is its own
+50-point assignment in Canvas, titled with its number and name (for example **S06 · Git and
+GitHub**): 40 points for the lesson's competency check and 10 for the text-box write-up.
 
-**Paste this straight into the text box of this assignment.** No attachment is needed — the
-artifacts are already sitting in the weekly entries you link to.
+**45 or better and you hold the skill permanently**; it does not repeat in a later semester.
+Below 45 the points still count toward the course, and you can try that skill again in a later
+week. You have finished M3 when you hold every skill in it.
 
-One line per skill: the skill, which entry it went in, the week, and where the artifact is.
-
-```
-Reading and critiquing papers      WR3   week of 8 Sep   github.com/you/thesis
-Literature review and gap-finding  WR5   week of 22 Sep  same repo, see README
-Logic and its failures             WR7   week of 6 Oct   attached to that entry
-Claim, reason, evidence            WW9   week of 20 Oct  Overleaf link in that entry
-Saying exactly what you claim      WW11  week of 3 Nov   PDF attached to that entry
-```
-
-Then **one paragraph, 150 words maximum**: which of the five was hardest, and why. Not
-what you did — you already wrote that. What was hard about it.
-
-That is the whole submission. It should take ten minutes.
-
-### How it is graded
-
-**Complete / redo.** Redo means one or more competency checks did not pass. I will name which
-skill and which check, and **you redo only that skill** — not the milestone, and not the others.
-A milestone marked complete is complete permanently; it does not repeat in a later semester.
-
-### Where to check what each skill needed
-
-[**The whole curriculum on one page**](https://sear-labs.github.io/teaching-phd-skills/handbook/curriculum.html) — every skill with the exact artifact it wanted
-and the checklist it was graded against. Use it to confirm you have everything before submitting.
-
-## Gate
-
-- [ ] All five skills submitted, each in a **different week**
-- [ ] Every competency check on every skill passes
-- [ ] The index gives a locatable entry and artifact for each
-- [ ] The reflection paragraph is present, and is about difficulty rather than activity
+[**The whole curriculum on one page**](https://sear-labs.github.io/teaching-phd-skills/handbook/curriculum.html) shows every skill with the exact artifact it wants
+and the checklist it is graded against.

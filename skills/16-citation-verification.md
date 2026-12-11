@@ -58,12 +58,12 @@ The table, plus a link to the updated draft showing the corrections.
 
 ## Turning it in
 
-**This replaces your reading entry for the week you do it.** Submit it to that week's
-**WR** assignment in Canvas — the same one you would have submitted anyway. It is not an
-extra piece of work on top of the log.
+Submit it to the **S16 · Reference manager and citation verification** assignment in Canvas. It is its own assignment, worth
+50 points: 40 for the competency check above and 10 for the text-box write-up.
+**45 or better and you hold the skill permanently**; it does not repeat in a later
+semester. Below 45 the points still count toward the course, and you can try the skill
+again in a later week. If the work is also part of your week, mention it in that
+week's research log as well.
 
 - **In the text box:** how many of the ten failed, and which kind of failure each was.
 - **You hand in:** A **ten-row table** — reference / does the DOI resolve / where the claim sits by page or figure / verdict — plus a link to the draft with the failures struck
-
-You do not submit anything to the milestone yet. When all five skills in **M4** are done, submit the **M4 — The Manuscript** assignment, which is just
-an index saying which week each one went in.

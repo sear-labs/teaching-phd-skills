@@ -19,8 +19,7 @@ it is in neither, they conclude there isn't one.
 
 ## External material
 
-The CCGA [IMRAD libguide](https://libguides.ccga.edu/researchbasics/imrad), already linked from
-Report Draft 1. It covers what belongs in each section. It does not cover the contribution
+The CCGA [IMRAD libguide](https://libguides.ccga.edu/researchbasics/imrad). It covers what belongs in each section. It does not cover the contribution
 claim, which is the mechanic and the only hard part.
 
 ## Governing part
@@ -57,12 +56,12 @@ Overleaf link showing the claim sentence and the topic sentences, in the target 
 
 ## Turning it in
 
-**This replaces your writing entry for the week you do it.** Submit it to that week's
-**WW** assignment in Canvas — the same one you would have submitted anyway. It is not an
-extra piece of work on top of the log.
+Submit it to the **S15 · IMRAD structure** assignment in Canvas. It is its own assignment, worth
+50 points: 40 for the competency check above and 10 for the text-box write-up.
+**45 or better and you hold the skill permanently**; it does not repeat in a later
+semester. Below 45 the points still count toward the course, and you can try the skill
+again in a later week. If the work is also part of your week, mention it in that
+week's research log as well.
 
 - **In the text box:** the claim sentence, and what you had to change after writing it.
 - **You hand in:** An **Overleaf link**: one contribution-claim sentence, and one topic sentence for every IMRAD section, each traceable to the claim in one step
-
-You do not submit anything to the milestone yet. When all five skills in **M4** are done, submit the **M4 — The Manuscript** assignment, which is just
-an index saying which week each one went in.
