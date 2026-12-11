@@ -2,7 +2,7 @@
 title: Reproducible Code
 milestone: M2
 tier: Year 1
-skills: Git and GitHub, Code folder structure, Reproducible environments, CLI agents and Claude Code
+skills: Git and GitHub, Preparing code: yours or inherited, Reproducible environments, CLI agents and Claude Code
 ---
 
 # M2 — Reproducible Code
@@ -20,8 +20,8 @@ your code on their machine and got your number.**
 | Skill | Channel | Turn in as |
 |---|---|---|
 | Git and GitHub | arithmetic | repo URL + git check-ignore -v output |
-| Code folder structure | arithmetic | repo URL + what-moved paragraph |
-| Reproducible environments | arithmetic | repo URL + partner's signed run log |
+| Preparing code: yours or inherited | arithmetic | repo URL + change paragraph, formulation map, assumptions |
+| Reproducible environments | arithmetic | repo URL + partner's signed reproduction log |
 | CLI agents and Claude Code | arithmetic | transcript excerpt + accepted diff |
 
 ### Order — this one is not optional

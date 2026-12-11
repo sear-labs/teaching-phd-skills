@@ -6,14 +6,14 @@ milestone: M1
 time: 4 hours
 prerequisites: 15-imrad, 16-citation-verification
 submit_as: Overleaf link plus compiled PDF
-artifact: An **Overleaf share link** plus the **compiled PDF**, in the target journal's own template, zero errors
+artifact: An **Overleaf share link** plus the **compiled PDF**, in the official template of the document you are writing toward, zero errors
 ---
 
 ## Why this exists
 
 Submissions stall on formatting, and they stall late — at the point where the science is done
 and the only thing between you and a submitted paper is a template you have never opened. The
-second failure is quieter: a journal template is a **contract about length**, and a draft
+second failure is quieter: a template is a **contract about length**, and a draft
 written in Word at 1.15 spacing has no idea whether it fits. Finding out at submission that you
 are four pages over means cutting under deadline, which means cutting badly.
 
@@ -21,7 +21,7 @@ are four pages over means cutting under deadline, which means cutting badly.
 
 Overleaf's [Learn LaTeX in 30
 minutes](https://www.overleaf.com/learn/latex/Learn_LaTeX_in_30_minutes) — syntax, environments,
-compiling. It covers the language. It does not cover journal templates or managing a
+compiling. It covers the language. It does not cover official templates or managing a
 bibliography at the scale of a real paper, both of which are below.
 
 ## Governing part
@@ -30,8 +30,9 @@ None.
 
 ## The mechanic
 
-1. **The real journal's official template**, downloaded from the journal, named in your
-   submission. Not a generic article class, not a template from a different journal that looks
+1. **The official template of the document you are writing toward**: a journal's, a
+   conference's, or the university's thesis template, downloaded from its source and named in
+   your submission. Not a generic article class, not a template from a different venue that looks
    similar. IEEE, Elsevier, and INFORMS classes all differ in ways that matter.
 2. **Your own writing** in it, not lorem ipsum — a draft, a proposal section, a chapter
    fragment. It does not have to be finished.
@@ -40,7 +41,7 @@ None.
    looking for them.
 4. **Compile with zero errors.** Then read the warnings, which is the step everyone skips.
    Overfull hbox warnings are how you find out a table is wider than the column.
-5. Check the page count against the journal's stated limit.
+5. Check the page count against the stated limit.
 
 ## Deliverable
 
@@ -48,11 +49,11 @@ Overleaf link plus the compiled PDF.
 
 ## Competency check
 
-- [ ] The template is the journal's official one, named
+- [ ] The template is the official one for a named journal, conference or thesis
 - [ ] Compiles with zero errors
 - [ ] Warnings read, and any overfull box in a figure or table resolved
 - [ ] Bibliography generated from a `.bib` file, not hand-written
-- [ ] Page count stated against the journal's limit
+- [ ] Page count stated against the stated limit
 
 ## Turning it in
 
@@ -63,5 +64,5 @@ semester. Below 45 the points still count toward the course, and you can try the
 again in a later week. If the work is also part of your week, mention it in that
 week's research log as well.
 
-- **In the text box:** which journal's template, and how far over or under the limit you landed.
-- **You hand in:** An **Overleaf share link** plus the **compiled PDF**, in the target journal's own template, zero errors
+- **In the text box:** which template, and how far over or under the limit you landed.
+- **You hand in:** An **Overleaf share link** plus the **compiled PDF**, in the official template of the document you are writing toward, zero errors

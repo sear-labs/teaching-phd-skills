@@ -31,11 +31,11 @@ every skill in it is held.
 | | | | |
 |---|---|---|---|
 | **M1** | The Workbench | 5 | Spreadsheets · Notebooks+AI · Command line · LaTeX · Sanity checks |
-| **M2** | Reproducible Code | 4 | Git · Folder structure · Environments · CLI agents |
+| **M2** | Reproducible Code | 4 | Git · Preparing code · Environments · CLI agents |
 | **M3** | Reading and Reasoning | 5 | Critique · Gap-finding · Logic · Claim/reason/evidence · Claim precision |
 | **M4** | The Manuscript | 5 | IMRAD · Citations · Authorship · Figures · Accessibility |
 | **M5** | The Review Cycle | 5 | Refereeing · Rebuttal · Venue · Talk · Defending |
-| **M6** | Stewardship | 4 | Zenodo · Data management · Proposals · Mentoring |
+| **M6** | Stewardship | 4 | Deposit and DOI · Data management · Proposals · Mentoring |
 
 Twenty-eight skills. Target two milestones per semester; the full set takes three to four
 semesters.

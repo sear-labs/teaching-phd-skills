@@ -26,7 +26,7 @@ read. Ask for it.
 
 ## Governing part
 
-None directly. The *Zenodo deposit* skill's deposit is governed by the standard; what you are permitted to put in
+None directly. The *Deposit and DOI* skill's deposit is governed by the standard; what you are permitted to put in
 it is governed by the agreements, which are not a code question.
 
 ## The mechanic

@@ -5,8 +5,8 @@ tier: year 1
 milestone: M2
 time: 4 hours (plus your partner's 1 hour)
 prerequisites: 07-code-folder-structure
-submit_as: repo URL plus your partner's signed run log
-artifact: A **repo URL** plus your partner's **run log, signed by them** — what they ran, what broke, what they had to guess, and whether the figure reproduced
+submit_as: repo URL plus your partner's signed reproduction log
+artifact: A **repo URL** plus your partner's **reproduction log, signed by them** — what they ran, what broke, what they had to guess, and whether the figure reproduced
 ---
 
 ## Why this exists
@@ -37,14 +37,14 @@ Your partner, **on their own machine**, working from your README alone, reproduc
 figure from your work. You may not help. You may not be in the room. Any question they have to
 ask you is a defect in the README, and it goes in the log.
 
-They write the run log: what they ran, what broke, what they had to guess. They sign it. If the
+They write the reproduction log: what they ran, what broke, what they had to guess. They sign it. If the
 number differs, that is not automatically a failure — but you must state a tolerance and say
 whether the divergence sits inside it. A tolerance chosen after seeing the divergence is not a
 tolerance.
 
 ## Deliverable
 
-Repo URL plus your partner's signed run log.
+Repo URL plus your partner's signed reproduction log.
 
 ## Competency check
 
@@ -65,4 +65,4 @@ again in a later week. If the work is also part of your week, mention it in that
 week's research log as well.
 
 - **In the text box:** what your partner could not do without asking you.
-- **You hand in:** A **repo URL** plus your partner's **run log, signed by them** — what they ran, what broke, what they had to guess, and whether the figure reproduced
+- **You hand in:** A **repo URL** plus your partner's **reproduction log, signed by them** — what they ran, what broke, what they had to guess, and whether the figure reproduced

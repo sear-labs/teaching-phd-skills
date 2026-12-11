@@ -19,7 +19,9 @@ paying attention. The skill is holding a position with evidence while being genu
 work with.
 
 This lesson pairs with *Reviewing papers*: a labmate referees your draft, and you respond to
-that report here.
+that report here. Journal reviews are the usual case, not the only one. A committee's written
+comments on your prospectus or a co-author's redline need the same table, and the same three
+rules apply.
 
 ## External material
 
@@ -55,7 +57,7 @@ PDF response letter.
 
 ## Competency check
 
-- [ ] Every reviewer point has a row
+- [ ] Every point in the critique has a row, whoever wrote it
 - [ ] Every claimed change is located by section or line
 - [ ] At least one point respectfully declined, with a reason rather than an apology
 - [ ] The revised draft actually contains the changes claimed — spot-checked against three rows
