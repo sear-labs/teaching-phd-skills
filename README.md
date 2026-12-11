@@ -1,6 +1,6 @@
 # PhD Research Skills — SEAR Lab
 
-Twenty-eight research skills, grouped into six competency milestones, taught in IE 6999 beside
+Twenty-eight research skills, grouped into six competency milestones, taught in IE 6397 (with the dissertation sections cross-listed into it) beside
 a weekly research log. This repository is the **source of truth**; Canvas is a delivery copy,
 regenerated from here.
 
@@ -86,8 +86,8 @@ python scripts/build_curriculum_page.py
 ## Regenerating Canvas
 
 ```bash
-python scripts/push_to_canvas.py --course 289753 --dry-run
-python scripts/push_to_canvas.py --course 289753
+python scripts/push_to_canvas.py --course 289280 --dry-run
+python scripts/push_to_canvas.py --course 289280
 ```
 
 Idempotent — matches by title and updates in place, so re-running never duplicates.

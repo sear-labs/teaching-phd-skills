@@ -39,9 +39,9 @@ updated invisible to students, which is what you want while drafting.
 
 Usage
 -----
-    python scripts/push_to_canvas.py --course 289753 --dry-run
-    python scripts/push_to_canvas.py --course 289753 --first-due 2027-01-24
-    python scripts/push_to_canvas.py --course 289753 --publish
+    python scripts/push_to_canvas.py --course 289280 --dry-run
+    python scripts/push_to_canvas.py --course 289280 --first-due 2027-01-26
+    python scripts/push_to_canvas.py --course 289280 --publish
 
 --first-due is optional: the date week 1's log is due (11:59 pm Central); each later
 week is seven days on. Without it the weekly logs have no due dates.
