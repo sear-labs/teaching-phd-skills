@@ -4,6 +4,13 @@
 assignments. It states the situation, the constraints, and the format. It is not itself
 a lesson.*
 
+> **Grading changed 2026-12-04 (Jones).** The WR/WW/WA log slots and the six complete/redo
+> milestone gates are gone. There is now one 50-point Weekly Research Log, each of the 28 skills
+> is its own 50-point assignment (40 competency check, 10 write-up; 45 or better holds the skill),
+> plus a 100-point Semester Reflection and a 100-point Presentation: 2,350 points offered against
+> a 1,000-point target, nothing dropped. Principle 2 in section 5 is superseded by that; the rest
+> of this brief stands. The handbook's *How this works* is current.
+
 ---
 
 ## 1. Who this is for

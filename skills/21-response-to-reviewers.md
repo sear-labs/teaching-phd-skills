@@ -18,8 +18,8 @@ rejected — because a reviewer who was mistaken and got agreement now knows the
 paying attention. The skill is holding a position with evidence while being genuinely easy to
 work with.
 
-This lesson pairs with your course structure directly: you receive a referee report on Report
-Draft 1 and respond to it in Report Draft 2.
+This lesson pairs with *Reviewing papers*: a labmate referees your draft, and you respond to
+that report here.
 
 ## External material
 
@@ -63,12 +63,12 @@ PDF response letter.
 
 ## Turning it in
 
-**This replaces your writing entry for the week you do it.** Submit it to that week's
-**WW** assignment in Canvas — the same one you would have submitted anyway. It is not an
-extra piece of work on top of the log.
+Submit it to the **S21 · Response to reviewers** assignment in Canvas. It is its own assignment, worth
+50 points: 40 for the competency check above and 10 for the text-box write-up.
+**45 or better and you hold the skill permanently**; it does not repeat in a later
+semester. Below 45 the points still count toward the course, and you can try the skill
+again in a later week. If the work is also part of your week, mention it in that
+week's research log as well.
 
 - **In the text box:** the point you disagreed with, and whether you still think you were right.
 - **You hand in:** A **PDF letter** built on a table — reviewer point / your response / the change made / exactly where it is in the revision — with every point given a row
-
-You do not submit anything to the milestone yet. When all five skills in **M5** are done, submit the **M5 — The Review Cycle** assignment, which is just
-an index saying which week each one went in.

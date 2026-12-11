@@ -70,12 +70,12 @@ Text entry: three quoted passages, each with the fallacy named and a repair prop
 
 ## Turning it in
 
-**This replaces your reading entry for the week you do it.** Submit it to that week's
-**WR** assignment in Canvas — the same one you would have submitted anyway. It is not an
-extra piece of work on top of the log.
+Submit it to the **S12 · Logic and its failures** assignment in Canvas. It is its own assignment, worth
+50 points: 40 for the competency check above and 10 for the text-box write-up.
+**45 or better and you hold the skill permanently**; it does not repeat in a later
+semester. Below 45 the points still count toward the course, and you can try the skill
+again in a later week. If the work is also part of your week, mention it in that
+week's research log as well.
 
 - **In the text box:** the fallacy you found in your own writing.
 - **You hand in:** **A text-box entry**: three quoted passages — one from a published paper, one from your own draft, one from AI output — each with the failure named and a concrete repair
-
-You do not submit anything to the milestone yet. When all five skills in **M3** are done, submit the **M3 — Reading and Reasoning** assignment, which is just
-an index saying which week each one went in.

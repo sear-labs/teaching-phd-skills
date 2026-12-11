@@ -2,8 +2,6 @@
 title: The Review Cycle
 milestone: M5
 tier: Year 3+
-grading: complete / redo
-points: 5
 skills: Reviewing papers, Response to reviewers, Venue and audience selection, Conference talk and poster, Defending your work
 ---
 
@@ -16,7 +14,7 @@ work, answer a review of your own, choose where to send it, present it, and defe
 questioning.
 
 These are one skill at five temperatures: **your work meeting other people.** The first two are
-reciprocal by design — **you referee a labmate's Report Draft 1 and they referee yours**, and
+reciprocal by design — **you referee a labmate's draft and they referee yours**, and
 each of you then writes the response letter to the review you received. Nothing here is
 simulated.
 
@@ -36,11 +34,10 @@ you already have at a reader who pays salaries instead of publishing papers.
 | Conference talk and poster | writing | slides PDF plus three questions |
 | Defending your work | writing | three steelmanned objections, delivered live |
 
-### This milestone is built on the course's existing structure
+### Pair up early
 
-Report Draft 1 (feedback) and Report Draft 2 (revised) already exist as assignments. Reviewing
-and responding slot into the gap between them. **Arrange your review pairing before Draft 1 is
-due** — after it, the timing no longer works.
+Reviewing and responding need a labmate whose draft is ready when yours is. **Arrange your
+review pairing early in the semester**; late in it, the timing no longer works.
 
 ### Defending your work does not wait for Year 3
 
@@ -49,44 +46,15 @@ prerequisite is *claim, reason, evidence* in M3. **If you are proposing next sem
 now** — it is the one skill with a hard external deadline attached, and rehearsing after the
 defence is worth nothing.
 
-## How you turn this in
+## How the skills are graded
 
-**Nothing new gets made for this.** All five skills were already submitted as ordinary
-weekly log entries, each one replacing that week's WR, WW or WA. This submission just tells me
-where to find them.
+**A milestone is a group of related skills, not an assignment.** Each skill in it is its own
+50-point assignment in Canvas, titled with its number and name (for example **S06 · Git and
+GitHub**): 40 points for the lesson's competency check and 10 for the text-box write-up.
 
-**Paste this straight into the text box of this assignment.** No attachment is needed — the
-artifacts are already sitting in the weekly entries you link to.
+**45 or better and you hold the skill permanently**; it does not repeat in a later semester.
+Below 45 the points still count toward the course, and you can try that skill again in a later
+week. You have finished M5 when you hold every skill in it.
 
-One line per skill: the skill, which entry it went in, the week, and where the artifact is.
-
-```
-Reviewing papers              WR3   week of 8 Sep   github.com/you/thesis
-Response to reviewers         WW5   week of 22 Sep  same repo, see README
-Venue and audience selection  WW7   week of 6 Oct   attached to that entry
-Conference talk and poster    WW9   week of 20 Oct  Overleaf link in that entry
-Defending your work           WW11  week of 3 Nov   PDF attached to that entry
-```
-
-Then **one paragraph, 150 words maximum**: which of the five was hardest, and why. Not
-what you did — you already wrote that. What was hard about it.
-
-That is the whole submission. It should take ten minutes.
-
-### How it is graded
-
-**Complete / redo.** Redo means one or more competency checks did not pass. I will name which
-skill and which check, and **you redo only that skill** — not the milestone, and not the others.
-A milestone marked complete is complete permanently; it does not repeat in a later semester.
-
-### Where to check what each skill needed
-
-[**The whole curriculum on one page**](https://sear-labs.github.io/teaching-phd-skills/handbook/curriculum.html) — every skill with the exact artifact it wanted
-and the checklist it was graded against. Use it to confirm you have everything before submitting.
-
-## Gate
-
-- [ ] All five skills submitted, each in a **different week**
-- [ ] Every competency check on every skill passes
-- [ ] The index gives a locatable entry and artifact for each
-- [ ] The reflection paragraph is present, and is about difficulty rather than activity
+[**The whole curriculum on one page**](https://sear-labs.github.io/teaching-phd-skills/handbook/curriculum.html) shows every skill with the exact artifact it wants
+and the checklist it is graded against.

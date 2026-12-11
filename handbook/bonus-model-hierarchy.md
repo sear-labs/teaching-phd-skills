@@ -128,11 +128,10 @@ sentences from step 4.
 
 ## Turning it in
 
-**If you do it, do it as one week's arithmetic entry.** Submit it to that week's **WA**
-assignment in Canvas, the same one you would have submitted anyway, with the one-page PDF
-attached and, in the text box, the pencil result in one line and whether the three rungs agreed.
+**If you do it, put it in that week's research log** as the arithmetic part of the week, with
+the one-page PDF attached and the pencil result in one line and whether the three rungs agreed.
 
-It does not count toward a milestone and nothing else needs submitting. It is here because it
+It has no assignment of its own and does not count toward a milestone. It is here because it
 is how this lab checks a model, including one an AI wrote for you: if the full model, switched
 down to the simple case, does not reproduce the hand result, something is wrong, and you now
 know where to look.

@@ -26,7 +26,7 @@ read. Ask for it.
 
 ## Governing part
 
-None directly. Skill 21's deposit is governed by the standard; what you are permitted to put in
+None directly. The *Zenodo deposit* skill's deposit is governed by the standard; what you are permitted to put in
 it is governed by the agreements, which are not a code question.
 
 ## The mechanic
@@ -61,12 +61,12 @@ One-page data statement, PDF.
 
 ## Turning it in
 
-**This replaces your arithmetic entry for the week you do it.** Submit it to that week's
-**WA** assignment in Canvas — the same one you would have submitted anyway. It is not an
-extra piece of work on top of the log.
+Submit it to the **S26 · Research data management** assignment in Canvas. It is its own assignment, worth
+50 points: 40 for the competency check above and 10 for the text-box write-up.
+**45 or better and you hold the skill permanently**; it does not repeat in a later
+semester. Below 45 the points still count toward the course, and you can try the skill
+again in a later week. If the work is also part of your week, mention it in that
+week's research log as well.
 
 - **In the text box:** which dataset's terms you could not find, and what you did about it.
 - **You hand in:** A **one-page PDF data statement** — per dataset: source, the instrument it arrived under, licence, any restriction quoted from the actual agreement, what is withheld and where it lives, and whether it may go into an AI tool
-
-You do not submit anything to the milestone yet. When all four skills in **M6** are done, submit the **M6 — Stewardship** assignment, which is just
-an index saying which week each one went in.

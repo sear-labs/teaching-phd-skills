@@ -52,12 +52,12 @@ Slides PDF, plus the three questions with your revised answers.
 
 ## Turning it in
 
-**This replaces your writing entry for the week you do it.** Submit it to that week's
-**WW** assignment in Canvas — the same one you would have submitted anyway. It is not an
-extra piece of work on top of the log.
+Submit it to the **S23 · Conference talk and poster** assignment in Canvas. It is its own assignment, worth
+50 points: 40 for the competency check above and 10 for the text-box write-up.
+**45 or better and you hold the skill permanently**; it does not repeat in a later
+semester. Below 45 the points still count toward the course, and you can try the skill
+again in a later week. If the work is also part of your week, mention it in that
+week's research log as well.
 
 - **In the text box:** the question you could not answer.
 - **You hand in:** A **slides PDF** plus the **three questions** you were actually asked and the answers you wish you had given
-
-You do not submit anything to the milestone yet. When all five skills in **M5** are done, submit the **M5 — The Review Cycle** assignment, which is just
-an index saying which week each one went in.

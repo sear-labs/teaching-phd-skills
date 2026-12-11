@@ -5,7 +5,7 @@ tier: year 1-2
 milestone: M3
 time: 3 hours
 prerequisites: none
-submit_as: WR entry, 300-500 words
+submit_as: 300-500 words in the text box
 artifact: **300–500 words in the text box**: the paper's claim quoted verbatim with a locator, the load-bearing assumption named, the gap between claimed and shown, and one alternative with its cost
 ---
 
@@ -20,8 +20,8 @@ question of somebody else's paper.
 ## External material
 
 The Purdue OWL [annotated bibliography
-samples](https://owl.purdue.edu/owl/general_writing/common_writing_assignments/annotated_bibliographies/annotated_bibliography_samples.html)
-already linked in WR1. It covers the form — summary, evaluation, reflection. It does not cover
+samples](https://owl.purdue.edu/owl/general_writing/common_writing_assignments/annotated_bibliographies/annotated_bibliography_samples.html).
+It covers the form — summary, evaluation, reflection. It does not cover
 how to evaluate evidence, which is the mechanic.
 
 ## Governing part
@@ -46,7 +46,7 @@ under.
 
 ## Deliverable
 
-WR entry, 300–500 words.
+300–500 words in the text box.
 
 ## Competency check
 
@@ -57,12 +57,12 @@ WR entry, 300–500 words.
 
 ## Turning it in
 
-**This replaces your reading entry for the week you do it.** Submit it to that week's
-**WR** assignment in Canvas — the same one you would have submitted anyway. It is not an
-extra piece of work on top of the log.
+Submit it to the **S10 · Reading and critiquing papers** assignment in Canvas. It is its own assignment, worth
+50 points: 40 for the competency check above and 10 for the text-box write-up.
+**45 or better and you hold the skill permanently**; it does not repeat in a later
+semester. Below 45 the points still count toward the course, and you can try the skill
+again in a later week. If the work is also part of your week, mention it in that
+week's research log as well.
 
 - **In the text box:** this is the entry.
 - **You hand in:** **300–500 words in the text box**: the paper's claim quoted verbatim with a locator, the load-bearing assumption named, the gap between claimed and shown, and one alternative with its cost
-
-You do not submit anything to the milestone yet. When all five skills in **M3** are done, submit the **M3 — Reading and Reasoning** assignment, which is just
-an index saying which week each one went in.

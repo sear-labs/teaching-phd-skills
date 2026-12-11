@@ -65,13 +65,13 @@ Repo URL.
 
 ## Turning it in
 
-**This replaces your writing entry for the week you do it.** Submit it to that week's
-**WW** assignment in Canvas — the same one you would have submitted anyway. It is not an
-extra piece of work on top of the log.
+Submit it to the **S19 · Accessibility of notebooks and figures** assignment in Canvas. It is its own assignment, worth
+50 points: 40 for the competency check above and 10 for the text-box write-up.
+**45 or better and you hold the skill permanently**; it does not repeat in a later
+semester. Below 45 the points still count toward the course, and you can try the skill
+again in a later week. If the work is also part of your week, mention it in that
+week's research log as well.
 
 - **In the text box:** how long the alt text actually took, and your estimate of what retrofitting your whole
 repo would cost.
 - **You hand in:** A **repo URL** — alt text naming the trend on every figure, no skipped heading levels, nothing encoded by colour alone, and a measured contrast ratio
-
-You do not submit anything to the milestone yet. When all five skills in **M4** are done, submit the **M4 — The Manuscript** assignment, which is just
-an index saying which week each one went in.

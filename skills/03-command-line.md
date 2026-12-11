@@ -5,7 +5,7 @@ tier: year 1
 milestone: M1
 time: 5 hours
 prerequisites: none
-submit_as: terminal transcript plus retrieved output, in a WA entry
+submit_as: terminal transcript plus retrieved output
 artifact: A **pasted terminal transcript** (not a screenshot — it must be searchable) plus the **output file** you pulled back off the remote machine
 ---
 
@@ -66,12 +66,12 @@ retrieved from the remote machine.
 
 ## Turning it in
 
-**This replaces your arithmetic entry for the week you do it.** Submit it to that week's
-**WA** assignment in Canvas — the same one you would have submitted anyway. It is not an
-extra piece of work on top of the log.
+Submit it to the **S03 · The command line and a remote machine** assignment in Canvas. It is its own assignment, worth
+50 points: 40 for the competency check above and 10 for the text-box write-up.
+**45 or better and you hold the skill permanently**; it does not repeat in a later
+semester. Below 45 the points still count toward the course, and you can try the skill
+again in a later week. If the work is also part of your week, mention it in that
+week's research log as well.
 
 - **In the text box:** what you ran remotely, and what broke the first time.
 - **You hand in:** A **pasted terminal transcript** (not a screenshot — it must be searchable) plus the **output file** you pulled back off the remote machine
-
-You do not submit anything to the milestone yet. When all five skills in **M1** are done, submit the **M1 — The Workbench** assignment, which is just
-an index saying which week each one went in.

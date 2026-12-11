@@ -5,7 +5,7 @@ tier: year 1
 milestone: M1
 time: 3 hours
 prerequisites: none
-submit_as: text entry in a WA entry
+submit_as: text entry
 artifact: **A text-box entry**: the magnitude you predicted before running, the actual, a unit audit of every input and output, one published reference value with its source, and one extreme case
 ---
 
@@ -82,12 +82,12 @@ and the extreme-case result.
 
 ## Turning it in
 
-**This replaces your arithmetic entry for the week you do it.** Submit it to that week's
-**WA** assignment in Canvas — the same one you would have submitted anyway. It is not an
-extra piece of work on top of the log.
+Submit it to the **S05 · Sanity checks and orders of magnitude** assignment in Canvas. It is its own assignment, worth
+50 points: 40 for the competency check above and 10 for the text-box write-up.
+**45 or better and you hold the skill permanently**; it does not repeat in a later
+semester. Below 45 the points still count toward the course, and you can try the skill
+again in a later week. If the work is also part of your week, mention it in that
+week's research log as well.
 
 - **In the text box:** what you predicted, what you got, and which one was wrong.
 - **You hand in:** **A text-box entry**: the magnitude you predicted before running, the actual, a unit audit of every input and output, one published reference value with its source, and one extreme case
-
-You do not submit anything to the milestone yet. When all five skills in **M1** are done, submit the **M1 — The Workbench** assignment, which is just
-an index saying which week each one went in.

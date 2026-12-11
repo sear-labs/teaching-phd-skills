@@ -69,12 +69,12 @@ PDF containing the map, the fifteen citations, and the gap paragraph.
 
 ## Turning it in
 
-**This replaces your reading entry for the week you do it.** Submit it to that week's
-**WR** assignment in Canvas — the same one you would have submitted anyway. It is not an
-extra piece of work on top of the log.
+Submit it to the **S11 · Literature review and gap-finding** assignment in Canvas. It is its own assignment, worth
+50 points: 40 for the competency check above and 10 for the text-box write-up.
+**45 or better and you hold the skill permanently**; it does not repeat in a later
+semester. Below 45 the points still count toward the course, and you can try the skill
+again in a later week. If the work is also part of your week, mention it in that
+week's research log as well.
 
 - **In the text box:** the axis you chose, and what you would have seen through the two you rejected.
 - **You hand in:** A **PDF**: your three candidate axes (dated, written before asking any AI) with a reason for rejecting two, fifteen cited papers positioned on the one you chose, the empty region, the three-part gap sentence, and who else could close it first
-
-You do not submit anything to the milestone yet. When all five skills in **M3** are done, submit the **M3 — Reading and Reasoning** assignment, which is just
-an index saying which week each one went in.

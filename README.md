@@ -1,8 +1,8 @@
 # PhD Research Skills — SEAR Lab
 
-Twenty-eight research skills, grouped into six competency milestones, delivered through the
-weekly research log in IE 6999. This repository is the **source of truth**; Canvas is a
-delivery copy, regenerated from here.
+Twenty-eight research skills, grouped into six competency milestones, taught in IE 6999 beside
+a weekly research log. This repository is the **source of truth**; Canvas is a delivery copy,
+regenerated from here.
 
 **Students start at [`handbook/README.md`](handbook/README.md).**
 
@@ -10,16 +10,23 @@ delivery copy, regenerated from here.
 
 ## The shape of it
 
-Students keep a weekly research log split into three channels — **reading, writing,
-arithmetic** — graded every week. That already existed and works. This curriculum slots into
-it rather than sitting beside it.
+The course frames a PhD as reading, writing and arithmetic at the highest level, and offers
+**2,350 points against a target of 1,000** (Jones, 2026-12-04). Students choose what to do; the
+total at the end decides pass or fail. Nothing is dropped.
 
-A **skill** is performed as one week's ordinary log entry. There is no extra weekly work: the
-skill replaces that week's entry, it does not stack on top of it.
+| Assignment | Each | Offered |
+|---|---|---|
+| Weekly Research Log: reflection, annotated bibliography, writing samples, experiments and analysis, supporting material (10 points each) | 50 | 15 |
+| Research Skills, S01–S28, one assignment per lesson | 50 | 28 |
+| Semester Reflection | 100 | 1 |
+| Presentation | 100 | 1 |
 
-A **milestone** is a group of related skills. When they are all in, the student submits an index
-saying which week each went in. Graded complete / redo. One demonstration and the skill is
-held permanently — it does not repeat in a later semester.
+A **skill** is graded 40 points against the lesson's competency check and 10 for the text-box
+write-up. **45 or better and the skill is held permanently** — it does not repeat in a later
+semester. Below 45 the score still counts toward the course and the student can try again.
+
+A **milestone** is a group of related skills, with no assignment of its own. It is finished when
+every skill in it is held.
 
 | | | | |
 |---|---|---|---|
@@ -79,8 +86,8 @@ python scripts/build_curriculum_page.py
 ## Regenerating Canvas
 
 ```bash
-python scripts/push_to_canvas.py --course 277913 --dry-run
-python scripts/push_to_canvas.py --course 277913
+python scripts/push_to_canvas.py --course 289753 --dry-run
+python scripts/push_to_canvas.py --course 289753
 ```
 
 Idempotent — matches by title and updates in place, so re-running never duplicates.

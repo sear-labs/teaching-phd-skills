@@ -5,7 +5,7 @@ tier: year 1
 milestone: M1
 time: 3 hours
 prerequisites: none
-submit_as: .xlsx plus the annotation, in a WA entry
+submit_as: .xlsx plus the annotation
 artifact: An **.xlsx** attached to the entry, plus a text-box write-up: raw sheet nothing writes to, transform sheet, one pivot, one chart with units, and your line-by-line annotation of the AI-written formula
 ---
 
@@ -60,7 +60,7 @@ than quietly fixing the note.
 
 ## Deliverable
 
-The `.xlsx` plus the annotation and the prediction, in that week's WA entry.
+The `.xlsx` plus the annotation and the prediction.
 
 ## Competency check
 
@@ -73,13 +73,13 @@ The `.xlsx` plus the annotation and the prediction, in that week's WA entry.
 
 ## Turning it in
 
-**This replaces your arithmetic entry for the week you do it.** Submit it to that week's
-**WA** assignment in Canvas — the same one you would have submitted anyway. It is not an
-extra piece of work on top of the log.
+Submit it to the **S01 · Spreadsheet discipline** assignment in Canvas. It is its own assignment, worth
+50 points: 40 for the competency check above and 10 for the text-box write-up.
+**45 or better and you hold the skill permanently**; it does not repeat in a later
+semester. Below 45 the points still count toward the course, and you can try the skill
+again in a later week. If the work is also part of your week, mention it in that
+week's research log as well.
 
 - **In the text box:** what you could not have written yourself, whether your prediction held, and one
 error the structure caught.
 - **You hand in:** An **.xlsx** attached to the entry, plus a text-box write-up: raw sheet nothing writes to, transform sheet, one pivot, one chart with units, and your line-by-line annotation of the AI-written formula
-
-You do not submit anything to the milestone yet. When all five skills in **M1** are done, submit the **M1 — The Workbench** assignment, which is just
-an index saying which week each one went in.

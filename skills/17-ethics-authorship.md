@@ -63,12 +63,12 @@ The statement, plus evidence it was circulated — a timestamp, a thread, a forw
 
 ## Turning it in
 
-**This replaces your writing entry for the week you do it.** Submit it to that week's
-**WW** assignment in Canvas — the same one you would have submitted anyway. It is not an
-extra piece of work on top of the log.
+Submit it to the **S17 · Research ethics and authorship** assignment in Canvas. It is its own assignment, worth
+50 points: 40 for the competency check above and 10 for the text-box write-up.
+**45 or better and you hold the skill permanently**; it does not repeat in a later
+semester. Below 45 the points still count toward the course, and you can try the skill
+again in a later week. If the work is also part of your week, mention it in that
+week's research log as well.
 
 - **In the text box:** who you nearly left off, and why you nearly did.
 - **You hand in:** **A text-box entry**: everyone who touched the paper, what it builds on and whose that is, CRediT roles per person, author vs. acknowledgement with reasons, the order, the corresponding author — plus proof you circulated it
-
-You do not submit anything to the milestone yet. When all five skills in **M4** are done, submit the **M4 — The Manuscript** assignment, which is just
-an index saying which week each one went in.
