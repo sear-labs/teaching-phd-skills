@@ -55,12 +55,21 @@ diff` already says what. If an agent drafts a message, check that the reason it 
 wrong reason is worse than none.
 
 **Then check it from a fresh clone.** The lab's private repositories get no CI (Part 1, rule 6),
-so nothing checks your work for you. Copy the standard's `templates/check-clean.sh` into
-`scripts/`. Put at least one change through a pull request, and before you open or update it,
-run `bash scripts/check-clean.sh` and paste its last line into the pull request's description.
-Mark solver runs and long simulations `@pytest.mark.slow`; the check skips them. (In an R
-project, set `TEST_CMD` to your test command.) A fresh clone is where you find out what only
-worked because of a file on your machine.
+so nothing checks your work for you. Copy the standard's committed script, not your working
+copy of it, and make every shell script keep Unix line endings:
+
+```
+git -C <code-standard> show HEAD:templates/check-clean.sh > scripts/check-clean.sh
+echo '*.sh text eol=lf' >> .gitattributes
+```
+
+A Windows working copy has CRLF line endings, and bash refuses to run them; the same trap catches
+any `.sh` you write for Slurm. Put at least one change through a pull request, and before you
+open or update it, run `bash scripts/check-clean.sh` and paste its last line into the pull
+request's description. Mark solver runs and long simulations `@pytest.mark.slow`, registering
+the marker in `pytest.ini` if the repository has one and in `pyproject.toml` if not; the check
+skips them. (In an R project, set `TEST_CMD` to your test command.) A fresh clone is where you
+find out what only worked because of a file on your machine.
 
 ## Deliverable
 
@@ -75,6 +84,7 @@ Repo URL plus the pasted `git check-ignore -v` output, and the pull request link
 - [ ] `git status` on a clean checkout is empty
 - [ ] No drafts, notes, outlines or slides in the repository or its history
 - [ ] A pull request whose description holds the last line of `check-clean.sh`, run before it was opened or updated
+- [ ] `.gitattributes` sets `*.sh text eol=lf`
 - [ ] For each ignored path, one line on **why** it must stay out (licensed, personal, a credential, regenerable). An agent can write a `.gitignore`; deciding what is sensitive is yours
 
 ## Turning it in
