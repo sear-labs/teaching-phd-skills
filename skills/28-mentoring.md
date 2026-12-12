@@ -52,6 +52,11 @@ Any design decision you make while bounding the task (a scope cut, a data source
 also gets a line in the project's `DECISIONS.md` (Part 2c), so the person you hand it to can see
 what was decided, and why, and does not quietly reverse it.
 
+Say at the handoff what credit the work can earn. Whether it makes them an author or an
+acknowledgement is decided by the standard's credit module (Part 1,
+[`details/part-01-credit.md`](https://github.com/sear-labs/code-standard/blob/main/details/part-01-credit.md)),
+and someone who does not know the bar cannot aim for it.
+
 Hand it off. Let them work.
 
 Then the retrospective, which is the graded part: **name at least two things you left
@@ -69,6 +74,7 @@ The task brief plus the retrospective, with the mentee's output linked.
 - [ ] Input and output paths specified, consistent with the repo archetype
 - [ ] A checkpoint date, before the deadline
 - [ ] Scope decisions made at the handoff logged in `DECISIONS.md`
+- [ ] What credit the work can earn stated at the handoff, against the credit module's test
 - [ ] Retrospective names at least two underspecified items
 - [ ] The mentee's actual output is linked
 - [ ] If they used git, their `.gitignore` was verified before their first commit
