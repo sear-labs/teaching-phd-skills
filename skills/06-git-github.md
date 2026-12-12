@@ -5,8 +5,8 @@ tier: year 1
 milestone: M2
 time: 4 hours
 prerequisites: none
-submit_as: repo URL plus pasted git check-ignore -v output
-artifact: A **repo URL** plus **pasted `git check-ignore -v` output** — one line per data file and credential path, each showing the rule that matched, and a one-line reason why that path must stay out
+submit_as: repo URL plus pasted git check-ignore -v output, plus a pull request link
+artifact: A **repo URL** plus **pasted `git check-ignore -v` output** — one line per data file and credential path, each showing the rule that matched, and a one-line reason why that path must stay out; plus the link to a **pull request** whose description holds a check run from a fresh clone
 ---
 
 ## Why this exists
@@ -35,7 +35,8 @@ be laid out.
 itself. Read them directly — the ordering is the entire point and a paraphrase of it here would
 be exactly the failure Part 0 describes. **Part 0, *What goes on GitHub, and what stays off public hosts***, decides what
 belongs in a repository at all, private or public: your notes, outlines, slides and paper drafts
-do not.
+do not, and they go to the lab's Google Drive instead. A repository with no remote may keep the
+writing already in it until it gets one; new writing goes to the Drive either way.
 
 ## The mechanic
 
@@ -46,16 +47,23 @@ On your actual dissertation code, in this order and no other:
    one invocation per path. The `-v` flag prints which rule matched. No output means no rule
    matched, which means the file is not ignored.
 3. Run `git status` and read every line. Anything listed is about to become public forever. A
-   draft, outline or slide deck listed there goes to the lab Drive, not into the commit.
+   draft, outline or slide deck listed there goes to the lab's Google Drive, not into the commit.
 4. Only now, the first commit.
 
 Then work normally for at least five commits, with messages that say **why**, not what. `git
 diff` already says what. If an agent drafts a message, check that the reason it gives is the real one: a plausible
 wrong reason is worse than none.
 
+**Then check it from a fresh clone.** GitHub Actions do not run on the lab's private
+repositories, so nothing checks your work for you. Put at least one change through a pull
+request: clone the repository into a new folder, set it up from its own instructions, run
+whatever tests it has and a linter (`ruff check` for Python, `lintr` for R), and paste the
+commands and their result into the pull request's description. A fresh clone is where you find
+out what only worked because of a file on your machine.
+
 ## Deliverable
 
-Repo URL plus the pasted `git check-ignore -v` output.
+Repo URL plus the pasted `git check-ignore -v` output, and the pull request link.
 
 ## Competency check
 
@@ -65,6 +73,7 @@ Repo URL plus the pasted `git check-ignore -v` output.
 - [ ] At least five commits whose messages state a reason
 - [ ] `git status` on a clean checkout is empty
 - [ ] No drafts, notes, outlines or slides in the repository or its history
+- [ ] A pull request whose description shows the tests and lint run from a fresh clone, with their result
 - [ ] For each ignored path, one line on **why** it must stay out (licensed, personal, a credential, regenerable). An agent can write a `.gitignore`; deciding what is sensitive is yours
 
 ## Turning it in
@@ -77,4 +86,4 @@ again in a later week. If the work is also part of your week, mention it in that
 week's research log as well.
 
 - **In the text box:** what you nearly committed and did not.
-- **You hand in:** A **repo URL** plus **pasted `git check-ignore -v` output** — one line per data file and credential path, each showing the rule that matched, and a one-line reason why that path must stay out
+- **You hand in:** A **repo URL** plus **pasted `git check-ignore -v` output** — one line per data file and credential path, each showing the rule that matched, and a one-line reason why that path must stay out; plus the link to a **pull request** whose description holds a check run from a fresh clone

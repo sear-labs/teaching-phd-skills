@@ -63,6 +63,9 @@ desktop.ini
 .vscode/
 .idea/
 
+# Session kickoff briefs: kept out of git, and not copied to the Drive either.
+KICKOFF.md
+
 # Code-trial handoffs and candidate responses. A labmate's unpublished research
 # code and a candidate's work: neither belongs in a PUBLIC repository.
 recruiting/*Version/

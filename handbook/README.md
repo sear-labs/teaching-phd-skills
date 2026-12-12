@@ -116,7 +116,7 @@ these twenty-eight skills that cannot be undone afterwards.
 
 | Skill | Channel | Turn in as |
 |---|---|---|
-| [Git and GitHub](../skills/06-git-github.md) | arithmetic | repo URL + `git check-ignore -v` output |
+| [Git and GitHub](../skills/06-git-github.md) | arithmetic | repo URL + `git check-ignore -v` output + PR link |
 | [Preparing code: yours or inherited](../skills/07-code-folder-structure.md) | arithmetic | repo URL + change paragraph, formulation map, assumptions |
 | [Reproducible environments](../skills/08-reproducible-environments.md) | arithmetic | repo URL + partner's signed reproduction log |
 | [CLI agents and Claude Code](../skills/09-cli-agents.md) | arithmetic | transcript excerpt + accepted diff |

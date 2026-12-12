@@ -56,6 +56,8 @@ restated here — go and read it before you deposit, not after.
 1. Link the repo to Zenodo.
 2. **Decide what is held back, before you tag.** Go through Part 0's exceptions with your PI.
    Each holdback gets a line in `DECISIONS.md` (Part 2c) saying what and why, never how it works.
+   If the repository's history holds drafts or anything else that should not be public, do not
+   rewrite that history: publish a fresh repository with clean history, and deposit that.
 3. **Tag a release.** The deposit captures the tag, so tag something you would want a stranger to
    run.
 4. Collect both DOIs.
