@@ -68,8 +68,17 @@ any `.sh` you write for Slurm. Put at least one change through a pull request, a
 open or update it, run `bash scripts/check-clean.sh` and paste its last line into the pull
 request's description. Mark solver runs and long simulations `@pytest.mark.slow`, registering
 the marker in `pytest.ini` if the repository has one and in `pyproject.toml` if not; the check
-skips them. (In an R project, set `TEST_CMD` to your test command.) A fresh clone is where you
-find out what only worked because of a file on your machine.
+skips them. (In an R project, set `TEST_CMD` to your test command.) The check also lints. Name
+the rules it lints with in `pyproject.toml`, so the choice is yours and written down:
+
+```
+[tool.ruff.lint]
+select = ["E", "F", "I"]
+```
+
+Only lint errors that are new since the base branch turn it red, so an old repository is not
+blocked by its past. A fresh clone is where you find out what only worked because of a file on
+your machine.
 
 ## Deliverable
 
@@ -85,6 +94,7 @@ Repo URL plus the pasted `git check-ignore -v` output, and the pull request link
 - [ ] No drafts, notes, outlines or slides in the repository or its history
 - [ ] A pull request whose description holds the last line of `check-clean.sh`, run before it was opened or updated
 - [ ] `.gitattributes` sets `*.sh text eol=lf`
+- [ ] `pyproject.toml` names the lint rules under `[tool.ruff.lint] select`
 - [ ] For each ignored path, one line on **why** it must stay out (licensed, personal, a credential, regenerable). An agent can write a `.gitignore`; deciding what is sensitive is yours
 
 ## Turning it in
