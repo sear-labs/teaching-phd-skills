@@ -26,7 +26,9 @@ bibliography at the scale of a real paper, both of which are below.
 
 ## Governing part
 
-None.
+None for the document itself. Where the draft lives is Part 0, *What goes on GitHub, and what stays off public hosts*: not
+in a code repository, so leave Overleaf's GitHub sync off for a paper. The code repository points
+to the paper once it is published.
 
 ## The mechanic
 

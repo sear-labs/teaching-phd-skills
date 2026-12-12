@@ -21,6 +21,10 @@ takes the idea. Ideas are rarely what gets taken; other groups have them in para
 a timestamped release shows is that you **executed** first, which usually protects the work
 better than hiding it.
 
+Public is the lab's default, and holding something back is a named exception your PI decides
+(Part 0, *What goes on GitHub, and what stays off public hosts*). A release is a public disclosure, so the decision comes
+before you tag, not after.
+
 The part students get wrong is not the deposit — Zenodo's GitHub
 integration is close to one click — it is which of the two DOIs goes where, and getting that
 backwards means your paper cites a moving target or your citation file pins a snapshot nobody
@@ -50,11 +54,13 @@ restated here — go and read it before you deposit, not after.
 ## The mechanic
 
 1. Link the repo to Zenodo.
-2. **Tag a release.** The deposit captures the tag, so tag something you would want a stranger to
+2. **Decide what is held back, before you tag.** Go through Part 0's exceptions with your PI.
+   Each holdback gets a line in `DECISIONS.md` (Part 2c) saying what and why, never how it works.
+3. **Tag a release.** The deposit captures the tag, so tag something you would want a stranger to
    run.
-3. Collect both DOIs.
-4. Put each in the place the standard specifies.
-5. Verify `CITATION.cff` parses — GitHub shows a "Cite this repository" button when it does, and
+4. Collect both DOIs.
+5. Put each in the place the standard specifies.
+6. Verify `CITATION.cff` parses — GitHub shows a "Cite this repository" button when it does, and
    silently shows nothing when it does not, which is how a broken file goes unnoticed for a year.
    **The licence does not make anyone cite you.** An MIT licence only requires keeping your
    copyright notice in copies of the code. What gets you cited is this file, the DOI, and the
@@ -74,6 +80,7 @@ Zenodo record URL.
 - [ ] `CITATION.cff` parses — the GitHub "Cite this repository" button appears
 - [ ] The paper's data-availability statement cites the correct one of the two
 - [ ] One sentence on why the tagged release is the one a stranger should run, and what you left out of it
+- [ ] Anything held back has a `DECISIONS.md` line saying what, why and who decided, and nothing about how it works
 - [ ] One sentence on when you are releasing relative to the paper, and why then
 
 ## Turning it in

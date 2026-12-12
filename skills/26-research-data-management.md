@@ -26,8 +26,9 @@ read. Ask for it.
 
 ## Governing part
 
-None directly. The *Deposit and DOI* skill's deposit is governed by the standard; what you are permitted to put in
-it is governed by the agreements, which are not a code question.
+**Part 0, *What goes on GitHub, and what stays off public hosts***, makes public the default and names the exceptions;
+data that can't be public is one of them. Which of your data falls under it is decided by the
+agreements, which are not a code question, and finding that out is what this statement is for.
 
 ## The mechanic
 
@@ -38,7 +39,8 @@ Write a one-page data statement for your own datasets. For each:
 - **Licence.** Named. "Public data" is not a licence; CC-BY-4.0 is.
 - **Restrictions**, quoted from the actual agreement rather than remembered. If you cannot find
   the agreement, that is the finding, and locating it is the assignment.
-- **What is deposited and what is withheld**, and why.
+- **What is deposited and what is withheld**, and why. Each withheld item also gets a line in
+  the project's `DECISIONS.md` (Part 2c): what and why, never how.
 - **Where the withheld version lives**, so that it is findable after you graduate.
 - **Which AI tools may see it.** Pasting a dataset into a chat or an agent session sends it to a
   third party. Say, per dataset, whether that is allowed under its instrument, and quote the clause
@@ -56,7 +58,7 @@ One-page data statement, PDF.
 - [ ] Source named with the instrument it arrived under
 - [ ] Licence named explicitly per dataset
 - [ ] Any restriction quoted from the agreement, with the agreement located
-- [ ] Withheld items named, with a reason and a location
+- [ ] Withheld items named, with a reason and a location, each with a `DECISIONS.md` line
 - [ ] Per dataset, whether it may go into an AI tool, decided from the agreement rather than assumed
 
 ## Turning it in

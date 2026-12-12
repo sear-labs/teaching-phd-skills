@@ -33,7 +33,9 @@ be laid out.
 
 `GETTING-STARTED.md` in the standard gives the four-step ordering. **Part 1** governs the repo
 itself. Read them directly — the ordering is the entire point and a paraphrase of it here would
-be exactly the failure Part 0 describes.
+be exactly the failure Part 0 describes. **Part 0, *What goes on GitHub, and what stays off public hosts***, decides what
+belongs in a repository at all, private or public: your notes, outlines, slides and paper drafts
+do not.
 
 ## The mechanic
 
@@ -43,7 +45,8 @@ On your actual dissertation code, in this order and no other:
 2. Verify it with `git check-ignore -v <path>` for **every** data file and credential file —
    one invocation per path. The `-v` flag prints which rule matched. No output means no rule
    matched, which means the file is not ignored.
-3. Run `git status` and read every line. Anything listed is about to become public forever.
+3. Run `git status` and read every line. Anything listed is about to become public forever. A
+   draft, outline or slide deck listed there goes to the lab Drive, not into the commit.
 4. Only now, the first commit.
 
 Then work normally for at least five commits, with messages that say **why**, not what. `git
@@ -61,6 +64,7 @@ Repo URL plus the pasted `git check-ignore -v` output.
 - [ ] Searching the full history for your own credential variable names returns nothing
 - [ ] At least five commits whose messages state a reason
 - [ ] `git status` on a clean checkout is empty
+- [ ] No drafts, notes, outlines or slides in the repository or its history
 - [ ] For each ignored path, one line on **why** it must stay out (licensed, personal, a credential, regenerable). An agent can write a `.gitignore`; deciding what is sensitive is yours
 
 ## Turning it in
