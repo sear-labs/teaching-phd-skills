@@ -54,12 +54,13 @@ Then work normally for at least five commits, with messages that say **why**, no
 diff` already says what. If an agent drafts a message, check that the reason it gives is the real one: a plausible
 wrong reason is worse than none.
 
-**Then check it from a fresh clone.** GitHub Actions do not run on the lab's private
-repositories, so nothing checks your work for you. Put at least one change through a pull
-request: clone the repository into a new folder, set it up from its own instructions, run
-whatever tests it has and a linter (`ruff check` for Python, `lintr` for R), and paste the
-commands and their result into the pull request's description. A fresh clone is where you find
-out what only worked because of a file on your machine.
+**Then check it from a fresh clone.** The lab's private repositories get no CI (Part 1, rule 6),
+so nothing checks your work for you. Copy the standard's `templates/check-clean.sh` into
+`scripts/`. Put at least one change through a pull request, and before you open or update it,
+run `bash scripts/check-clean.sh` and paste its last line into the pull request's description.
+Mark solver runs and long simulations `@pytest.mark.slow`; the check skips them. (In an R
+project, set `TEST_CMD` to your test command.) A fresh clone is where you find out what only
+worked because of a file on your machine.
 
 ## Deliverable
 
@@ -73,7 +74,7 @@ Repo URL plus the pasted `git check-ignore -v` output, and the pull request link
 - [ ] At least five commits whose messages state a reason
 - [ ] `git status` on a clean checkout is empty
 - [ ] No drafts, notes, outlines or slides in the repository or its history
-- [ ] A pull request whose description shows the tests and lint run from a fresh clone, with their result
+- [ ] A pull request whose description holds the last line of `check-clean.sh`, run before it was opened or updated
 - [ ] For each ignored path, one line on **why** it must stay out (licensed, personal, a credential, regenerable). An agent can write a `.gitignore`; deciding what is sensitive is yours
 
 ## Turning it in

@@ -59,7 +59,9 @@ restated here — go and read it before you deposit, not after.
    If the repository's history holds drafts or anything else that should not be public, do not
    rewrite that history: publish a fresh repository with clean history, and deposit that.
 3. **Tag a release.** The deposit captures the tag, so tag something you would want a stranger to
-   run.
+   run. If the repository becomes public for this release, that turns its CI on for the first
+   time: wait for it to pass on the commit you will tag (Part 5), because a deposited version
+   cannot be deleted, only superseded.
 4. Collect both DOIs.
 5. Put each in the place the standard specifies.
 6. Verify `CITATION.cff` parses — GitHub shows a "Cite this repository" button when it does, and
@@ -82,6 +84,7 @@ Zenodo record URL.
 - [ ] `CITATION.cff` parses — the GitHub "Cite this repository" button appears
 - [ ] The paper's data-availability statement cites the correct one of the two
 - [ ] One sentence on why the tagged release is the one a stranger should run, and what you left out of it
+- [ ] If the repository was made public for this release, CI passed on the tagged commit before the tag
 - [ ] Anything held back has a `DECISIONS.md` line saying what, why and who decided, and nothing about how it works
 - [ ] One sentence on when you are releasing relative to the paper, and why then
 
