@@ -15,8 +15,8 @@ argument itself was M3; this is the production of the artifact that carries it.
 All five are performed on the same draft, which is the point — the structure, the references,
 the credit, the figures and the alt text are five passes over one document, not five documents.
 
-Do it on the paper or chapter you are already drafting, the one whose pages go into your
-weekly research log, and the work is shared rather than doubled.
+Do it on the paper or chapter you are already drafting, and the work is shared rather than
+doubled.
 
 ## The five skills
 
@@ -48,13 +48,8 @@ in this curriculum with an external date attached.
 
 ## How the skills are graded
 
-**A milestone is a group of related skills, not an assignment.** Each skill in it is its own
-50-point assignment in Canvas, titled with its number and name (for example **S06 · Git and
-GitHub**): 40 points for the lesson's competency check and 10 for the text-box write-up.
-
-**45 or better and you hold the skill permanently**; it does not repeat in a later semester.
-Below 45 the points still count toward the course, and you can try that skill again in a later
-week. You have finished M4 when you hold every skill in it.
+**A milestone is a group of related skills, not an assignment.** Each skill is passed against
+its lesson's competency check. You have finished M4 when you can pass every skill in it.
 
 [**The whole curriculum on one page**](https://sear-labs.github.io/teaching-phd-skills/handbook/curriculum.html) shows every skill with the exact artifact it wants
 and the checklist it is graded against.

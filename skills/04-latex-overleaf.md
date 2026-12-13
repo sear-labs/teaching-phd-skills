@@ -62,14 +62,7 @@ Overleaf link or zipped TeX source, plus the compiled PDF.
 - [ ] Bibliography generated from a `.bib` file, not hand-written
 - [ ] Page count stated against the stated limit
 
-## Turning it in
+## Handing it in
 
-Submit it to the **S04 · LaTeX and Overleaf** assignment in Canvas. It is its own assignment, worth
-50 points: 40 for the competency check above and 10 for the text-box write-up.
-**45 or better and you hold the skill permanently**; it does not repeat in a later
-semester. Below 45 the points still count toward the course, and you can try the skill
-again in a later week. If the work is also part of your week, mention it in that
-week's research log as well.
-
-- **In the text box:** which template, and how far over or under the limit you landed.
+- **Write-up:** which template, and how far over or under the limit you landed.
 - **You hand in:** An **Overleaf share link** or a **zip of the TeX source** (`.tex`, `.bib` and the template's class files), plus the **compiled PDF**, in the official template of the document you are writing toward, zero errors

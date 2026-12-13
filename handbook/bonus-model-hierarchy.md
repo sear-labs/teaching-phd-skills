@@ -126,12 +126,12 @@ sentences from step 4.
 - [ ] Any disagreement between rungs is explained, not averaged away
 - [ ] One sentence on what the pencil showed that the simulation hides, and one on what the simulation showed that the pencil missed
 
-## Turning it in
+## Handing it in
 
-**If you do it, put it in that week's research log** as the arithmetic part of the week, with
-the one-page PDF attached and the pencil result in one line and whether the three rungs agreed.
+**If you do it, keep the one-page PDF,** with the pencil result in one line and whether the
+three rungs agreed.
 
-It has no assignment of its own and does not count toward a milestone. It is here because it
+It belongs to no milestone. It is here because it
 is how this lab checks a model, including one an AI wrote for you: if the full model, switched
 down to the simple case, does not reproduce the hand result, something is wrong, and you now
 know where to look.

@@ -101,14 +101,7 @@ Repo URL plus the pasted `git check-ignore -v` output, and the pull request link
 - [ ] In a Python project, the lint rules are named under `[tool.ruff.lint] select`
 - [ ] For each ignored path, one line on **why** it must stay out (licensed, personal, a credential, regenerable). An agent can write a `.gitignore`; deciding what is sensitive is yours
 
-## Turning it in
+## Handing it in
 
-Submit it to the **S06 · Git and GitHub** assignment in Canvas. It is its own assignment, worth
-50 points: 40 for the competency check above and 10 for the text-box write-up.
-**45 or better and you hold the skill permanently**; it does not repeat in a later
-semester. Below 45 the points still count toward the course, and you can try the skill
-again in a later week. If the work is also part of your week, mention it in that
-week's research log as well.
-
-- **In the text box:** what you nearly committed and did not.
+- **Write-up:** what you nearly committed and did not.
 - **You hand in:** A **repo URL** plus **pasted `git check-ignore -v` output** — one line per data file and credential path, each showing the rule that matched, and a one-line reason why that path must stay out; plus the link to a **pull request** whose description holds a check run from a fresh clone

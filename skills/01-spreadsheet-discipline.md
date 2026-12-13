@@ -6,7 +6,7 @@ milestone: M1
 time: 3 hours
 prerequisites: none
 submit_as: .xlsx plus the annotation
-artifact: An **.xlsx** attached to the entry, plus a text-box write-up: raw sheet nothing writes to, its run-log entry, transform sheet, one pivot, one chart with units, and your line-by-line annotation of the AI-written formula
+artifact: An **.xlsx**, plus a write-up: raw sheet nothing writes to, its run-log entry, transform sheet, one pivot, one chart with units, and your line-by-line annotation of the AI-written formula
 ---
 
 ## Why this exists
@@ -109,15 +109,8 @@ The `.xlsx` plus the annotation and the prediction.
 - [ ] An AI-generated formula, with every argument annotated in the student's own words
 - [ ] A deliberate break, with the prediction shown before the result
 
-## Turning it in
+## Handing it in
 
-Submit it to the **S01 · Spreadsheet discipline** assignment in Canvas. It is its own assignment, worth
-50 points: 40 for the competency check above and 10 for the text-box write-up.
-**45 or better and you hold the skill permanently**; it does not repeat in a later
-semester. Below 45 the points still count toward the course, and you can try the skill
-again in a later week. If the work is also part of your week, mention it in that
-week's research log as well.
-
-- **In the text box:** what you could not have written yourself, whether your prediction held, and one
+- **Write-up:** what you could not have written yourself, whether your prediction held, and one
 error the structure caught.
-- **You hand in:** An **.xlsx** attached to the entry, plus a text-box write-up: raw sheet nothing writes to, its run-log entry, transform sheet, one pivot, one chart with units, and your line-by-line annotation of the AI-written formula
+- **You hand in:** An **.xlsx**, plus a write-up: raw sheet nothing writes to, its run-log entry, transform sheet, one pivot, one chart with units, and your line-by-line annotation of the AI-written formula

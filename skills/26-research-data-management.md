@@ -61,14 +61,7 @@ One-page data statement, PDF, with each withheld item's `DECISIONS.md` line quot
 - [ ] Withheld items named, with a reason and a location, each with a `DECISIONS.md` line
 - [ ] Per dataset, whether it may go into an AI tool, decided from the agreement rather than assumed
 
-## Turning it in
+## Handing it in
 
-Submit it to the **S26 · Research data management** assignment in Canvas. It is its own assignment, worth
-50 points: 40 for the competency check above and 10 for the text-box write-up.
-**45 or better and you hold the skill permanently**; it does not repeat in a later
-semester. Below 45 the points still count toward the course, and you can try the skill
-again in a later week. If the work is also part of your week, mention it in that
-week's research log as well.
-
-- **In the text box:** which dataset's terms you could not find, and what you did about it.
+- **Write-up:** which dataset's terms you could not find, and what you did about it.
 - **You hand in:** A **one-page PDF data statement** — per dataset: source, the instrument it arrived under, licence, any restriction quoted from the actual agreement, what is withheld and where it lives, and whether it may go into an AI tool

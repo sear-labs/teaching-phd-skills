@@ -56,14 +56,7 @@ The table, plus a link to the updated draft showing the corrections.
 - [ ] Any reference that failed is struck from the draft, and the draft link shows it
 - [ ] The count of failures is stated plainly
 
-## Turning it in
+## Handing it in
 
-Submit it to the **S16 · Reference manager and citation verification** assignment in Canvas. It is its own assignment, worth
-50 points: 40 for the competency check above and 10 for the text-box write-up.
-**45 or better and you hold the skill permanently**; it does not repeat in a later
-semester. Below 45 the points still count toward the course, and you can try the skill
-again in a later week. If the work is also part of your week, mention it in that
-week's research log as well.
-
-- **In the text box:** how many of the ten failed, and which kind of failure each was.
+- **Write-up:** how many of the ten failed, and which kind of failure each was.
 - **You hand in:** A **ten-row table** — reference / does the DOI resolve / where the claim sits by page or figure / verdict — plus a link to the draft with the failures struck

@@ -6,7 +6,7 @@ milestone: M1
 time: 4 hours
 prerequisites: none
 submit_as: notebook link (view access) plus the verification table
-artifact: A **notebook share link** (view access on) plus a **verification table** pasted in the text box: one row per factual claim — claim, verified / unverified / wrong, and how you checked it
+artifact: A **notebook share link** (view access on) plus a **verification table** in the write-up: one row per factual claim — claim, verified / unverified / wrong, and how you checked it
 ---
 
 ## Why this exists
@@ -68,14 +68,7 @@ link only you can open is the most common reason this comes back. Plus the verif
 - [ ] Every factual claim is a row, each naming a specific verification method
 - [ ] At least one claim identified as wrong or unverifiable
 
-## Turning it in
+## Handing it in
 
-Submit it to the **S02 · Notebooks and AI assistance** assignment in Canvas. It is its own assignment, worth
-50 points: 40 for the competency check above and 10 for the text-box write-up.
-**45 or better and you hold the skill permanently**; it does not repeat in a later
-semester. Below 45 the points still count toward the course, and you can try the skill
-again in a later week. If the work is also part of your week, mention it in that
-week's research log as well.
-
-- **In the text box:** whether the notebook agreed with your hand result, and what the model got wrong.
-- **You hand in:** A **notebook share link** (view access on) plus a **verification table** pasted in the text box: one row per factual claim — claim, verified / unverified / wrong, and how you checked it
+- **Write-up:** whether the notebook agreed with your hand result, and what the model got wrong.
+- **You hand in:** A **notebook share link** (view access on) plus a **verification table** in the write-up: one row per factual claim — claim, verified / unverified / wrong, and how you checked it

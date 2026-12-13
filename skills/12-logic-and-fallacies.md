@@ -6,7 +6,7 @@ milestone: M3
 time: 3 hours
 prerequisites: 13-claim-reason-evidence
 submit_as: text entry, three worked examples
-artifact: **A text-box entry**: three quoted passages — one from a published paper, one from your own draft, one from AI output — each with the failure named and a concrete repair
+artifact: **A written entry**: three quoted passages — one from a published paper, one from your own draft, one from AI output — each with the failure named and a concrete repair
 ---
 
 ## Why this exists
@@ -68,14 +68,7 @@ Text entry: three quoted passages, each with the fallacy named and a repair prop
 - [ ] A concrete repair for each — what evidence or qualifier would fix it
 - [ ] The one from your own draft is actually fixed, and the draft link shows it
 
-## Turning it in
+## Handing it in
 
-Submit it to the **S12 · Logic and its failures** assignment in Canvas. It is its own assignment, worth
-50 points: 40 for the competency check above and 10 for the text-box write-up.
-**45 or better and you hold the skill permanently**; it does not repeat in a later
-semester. Below 45 the points still count toward the course, and you can try the skill
-again in a later week. If the work is also part of your week, mention it in that
-week's research log as well.
-
-- **In the text box:** the fallacy you found in your own writing.
-- **You hand in:** **A text-box entry**: three quoted passages — one from a published paper, one from your own draft, one from AI output — each with the failure named and a concrete repair
+- **Write-up:** the fallacy you found in your own writing.
+- **You hand in:** **A written entry**: three quoted passages — one from a published paper, one from your own draft, one from AI output — each with the failure named and a concrete repair

@@ -24,7 +24,7 @@ You may reuse and adapt these with attribution. Attribute as:
 Covered by the MIT licence in `LICENSE`
 ---------------------------------------
 
-    scripts/**                      the page builder and the Canvas tooling
+    scripts/**                      the curriculum page builder
 
 What this file does NOT cover
 -----------------------------
@@ -33,6 +33,5 @@ What this file does NOT cover
                                     copyright of the student who wrote it and is shown
                                     with their permission. It is NOT licensed for reuse
                                     by this file, whatever its path.
-    records/**                      Must never hold anything. See .gitignore.
 
 This repository is public. Nothing in it is, or should become, a student record.

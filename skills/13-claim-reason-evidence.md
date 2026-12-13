@@ -64,14 +64,7 @@ One page: the claim sentence, the warrant stated explicitly, and three objection
 - [ ] Three objections, none of them trivial
 - [ ] For each objection, one line on whether the paper currently answers it
 
-## Turning it in
+## Handing it in
 
-Submit it to the **S13 · Claim, reason, evidence** assignment in Canvas. It is its own assignment, worth
-50 points: 40 for the competency check above and 10 for the text-box write-up.
-**45 or better and you hold the skill permanently**; it does not repeat in a later
-semester. Below 45 the points still count toward the course, and you can try the skill
-again in a later week. If the work is also part of your week, mention it in that
-week's research log as well.
-
-- **In the text box:** the warrant you did not know you were assuming.
+- **Write-up:** the warrant you did not know you were assuming.
 - **You hand in:** **One page**: the claim sentence with all three slots filled, the warrant written out as a general principle, and three objections a competent person would actually raise

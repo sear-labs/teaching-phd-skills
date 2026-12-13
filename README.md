@@ -1,8 +1,8 @@
 # PhD Research Skills — SEAR Lab
 
-Twenty-eight research skills, grouped into six competency milestones, taught in IE 6397 (with the dissertation sections cross-listed into it) beside
-a weekly research log. This repository is the **source of truth**; Canvas is a delivery copy,
-regenerated from here.
+Twenty-eight research skills for a PhD in engineering, grouped into six competency milestones.
+This repository holds the skills and nothing about any one course: how a course grades them and
+delivers them (points, assignments, an LMS) is kept with that course.
 
 **Students start at [`handbook/README.md`](handbook/README.md).**
 
@@ -10,23 +10,11 @@ regenerated from here.
 
 ## The shape of it
 
-The course frames a PhD as reading, writing and arithmetic at the highest level, and offers
-**2,350 points against a target of 1,000** (Jones, 2026-12-04). Students choose what to do; the
-total at the end decides pass or fail. Nothing is dropped.
-
-| Assignment | Each | Offered |
-|---|---|---|
-| Weekly Research Log: reflection, annotated bibliography, writing samples, experiments and analysis, supporting material (10 points each) | 50 | 15 |
-| Research Skills, S01–S28, one assignment per lesson | 50 | 28 |
-| Semester Reflection | 100 | 1 |
-| Presentation | 100 | 1 |
-
-A **skill** is graded 40 points against the lesson's competency check and 10 for the text-box
-write-up. **45 or better and the skill is held permanently** — it does not repeat in a later
-semester. Below 45 the score still counts toward the course and the student can try again.
+A PhD is framed as reading, writing and arithmetic at the highest level. Each skill is
+passed against its lesson's competency check, on the student's own work.
 
 A **milestone** is a group of related skills, with no assignment of its own. It is finished when
-every skill in it is held.
+every skill in it is passed.
 
 | | | | |
 |---|---|---|---|
@@ -41,11 +29,10 @@ Twenty-eight skills. Target two milestones per semester; the full set takes thre
 semesters.
 
 Nothing is gated — no prerequisites, no completion requirements, no sequential progress. The
-tiers are advice about a sensible order, not locks, because the course runs every semester with
-a mixed cohort and any fixed schedule is wrong for most of the room.
+tiers are advice about a sensible order, not locks, because a cohort is mixed and any fixed
+schedule is wrong for most of the room.
 
-**Two ungraded companion pages**, narrowing from general to lab-specific. Both ship as Canvas
-pages with no assignment attached.
+**Two ungraded companion pages**, narrowing from general to lab-specific.
 
 - [`handbook/sear-lab-domain-knowledge.md`](handbook/sear-lab-domain-knowledge.md) — the lab. Infrastructure's three
   layers, the three research areas laid against them, and which course goes deep on each.
@@ -62,11 +49,11 @@ simulation. It belongs to no milestone, so the count stays at twenty-eight.
 
 ```
 skills/        28 lesson packages, one per skill
-milestones/    6 milestone definitions and their gates
+milestones/    6 milestone definitions
 handbook/      the public-facing entry point, plus the two ungraded pages
 exemplars/     passed student artifacts, with permission
-records/       Canvas exports (gitignored — may contain student names)
-scripts/       the Canvas generators
+scripts/       the curriculum page builder
+tests/         smoke test: the curriculum page matches a fresh build
 docs/          design brief and background notes
 ```
 
@@ -82,22 +69,6 @@ docs/          design brief and background notes
 ```bash
 python scripts/build_curriculum_page.py
 ```
-
-## Regenerating Canvas
-
-```bash
-python scripts/push_to_canvas.py --course 289280 --dry-run
-python scripts/push_to_canvas.py --course 289280
-```
-
-Idempotent — matches by title and updates in place, so re-running never duplicates.
-Everything is created **unpublished**; publishing is a decision made in Canvas.
-
-Requires `pandoc` on PATH and `CANVAS_TOKEN` in the environment. **The token is never
-written to this repository.** This repository is public.
-
-Edit the Markdown here and re-run. Do not edit a generated page in Canvas — the next run
-overwrites it.
 
 ## Two rules this repository follows
 

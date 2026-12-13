@@ -97,14 +97,7 @@ The three steelmanned objections with responses, plus delivery to the lab group.
 - [ ] Delivered live, with a note on which question the lab asked that you had not anticipated
 - [ ] Predicted versus found: how far the findings moved from what you expected beforehand, and why
 
-## Turning it in
+## Handing it in
 
-Submit it to the **S24 · Defending your work** assignment in Canvas. It is its own assignment, worth
-50 points: 40 for the competency check above and 10 for the text-box write-up.
-**45 or better and you hold the skill permanently**; it does not repeat in a later
-semester. Below 45 the points still count toward the course, and you can try the skill
-again in a later week. If the work is also part of your week, mention it in that
-week's research log as well.
-
-- **In the text box:** the objection you could not answer, and what you are going to do about it.
+- **Write-up:** the objection you could not answer, and what you are going to do about it.
 - **You hand in:** A **PDF**: three objections written in the critic's voice at full strength, your response to each, and each response classified as wrong / right-and-costly / right-and-unfixable, plus a paragraph on how far your findings moved from what you predicted, and why

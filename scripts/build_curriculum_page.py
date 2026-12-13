@@ -221,7 +221,6 @@ def main():
           <div class="handin">
             <span class="hlab">You hand in</span>
             <p>{inline_md(artifact)}</p>
-            <p class="where">Submitted to <strong>S{num} &middot; {html.escape(s["title"])}</strong> in Canvas &mdash; 50 points; 45 or better and you hold it.</p>
           </div>
           <p class="why">{inline_md(why)}</p>
           <details><summary>It passes when &mdash; all {len(checks)} of these are true</summary>
@@ -398,9 +397,8 @@ TEMPLATE = """<title>The Whole Curriculum</title>
     <p class="kicker">SEAR Lab &middot; UT Arlington</p>
     <h1>The whole curriculum, on one page</h1>
     <p class="standfirst">All {count} skills, each showing <strong>the exact artifact you hand
-      in</strong> and the checklist it is graded against. Each skill is its own 50-point assignment
-      in Canvas, named on its card; 45 or better and you hold it permanently. Every lesson exists
-      in full in the handbook; this is the index.</p>
+      in</strong> and the checklist it is passed against. Every lesson exists in full in the
+      handbook; this is the index.</p>
   </header>
 
   <nav aria-label="Milestones">

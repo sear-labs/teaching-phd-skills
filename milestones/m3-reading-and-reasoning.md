@@ -49,7 +49,7 @@ Say that instead of the phrase. It is more impressive, and it is true.
 
 | Skill | Channel | Turn in as |
 |---|---|---|
-| Reading and critiquing papers | reading | 300–500 words in the text box |
+| Reading and critiquing papers | reading | 300–500 words |
 | Literature review and gap-finding | reading | PDF: three candidate axes, the map, the gap |
 | Logic and its failures | reading | three worked examples |
 | Claim, reason, evidence | writing | one page |
@@ -66,13 +66,8 @@ written yet, take the three reading skills first and come back.
 
 ## How the skills are graded
 
-**A milestone is a group of related skills, not an assignment.** Each skill in it is its own
-50-point assignment in Canvas, titled with its number and name (for example **S06 · Git and
-GitHub**): 40 points for the lesson's competency check and 10 for the text-box write-up.
-
-**45 or better and you hold the skill permanently**; it does not repeat in a later semester.
-Below 45 the points still count toward the course, and you can try that skill again in a later
-week. You have finished M3 when you hold every skill in it.
+**A milestone is a group of related skills, not an assignment.** Each skill is passed against
+its lesson's competency check. You have finished M3 when you can pass every skill in it.
 
 [**The whole curriculum on one page**](https://sear-labs.github.io/teaching-phd-skills/handbook/curriculum.html) shows every skill with the exact artifact it wants
 and the checklist it is graded against.
