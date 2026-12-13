@@ -50,7 +50,7 @@ The last line is the one that matters to the lab and the one students skip.
 
 ## Deliverable
 
-One-page data statement, PDF.
+One-page data statement, PDF, with each withheld item's `DECISIONS.md` line quoted.
 
 ## Competency check
 

@@ -42,10 +42,12 @@ number differs, that is not automatically a failure — but you must state a tol
 whether the divergence sits inside it. A tolerance chosen after seeing the divergence is not a
 tolerance.
 
-Before you hand it over, run the standard's clean check with `--fresh-env` (Part 1, rule 6;
-`templates/check-clean.sh`). It builds a new environment from only the packages you declared. In
-a repository that will never be public, no CI will ever do that for you: the flag is the machine's
-check that your declared packages are complete, and your partner is the human one.
+Before you hand it over, if your project declares its Python packages with pip
+(`requirements.txt` or `pyproject.toml`), run the clean check from the *Git and GitHub* skill
+with `--fresh-env`, in Git Bash (Part 1, rule 6). It builds a new environment from only the
+packages you declared. In a repository that will never be public, no CI will ever do that for
+you. It does not cover a conda `environment.yml` or an R library: there, your partner's run is
+the only check, which is one more reason it matters.
 
 ## Deliverable
 

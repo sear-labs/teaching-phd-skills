@@ -3,7 +3,7 @@ title: Git and GitHub
 channel: arithmetic
 tier: year 1
 milestone: M2
-time: 4 hours
+time: 5 hours
 prerequisites: none
 submit_as: repo URL plus pasted git check-ignore -v output, plus a pull request link
 artifact: A **repo URL** plus **pasted `git check-ignore -v` output** — one line per data file and credential path, each showing the rule that matched, and a one-line reason why that path must stay out; plus the link to a **pull request** whose description holds a check run from a fresh clone
@@ -19,7 +19,7 @@ agreement, a draft you would rather nobody saw. Deleting it later removes it fro
 from the history, and making a repository public later publishes the whole history, not just
 what is in it today.
 This lab keeps Gurobi WLS credentials and ERCOT data under use agreements in the same
-directories as code. It is the only mistake on this list of twenty-four that cannot be undone
+directories as code. It is the only mistake on this list of twenty-eight that cannot be undone
 afterwards, which is why the ordering below is not a suggestion.
 
 ## External material
@@ -33,10 +33,9 @@ be laid out.
 
 `GETTING-STARTED.md` in the standard gives the four-step ordering. **Part 1** governs the repo
 itself. Read them directly — the ordering is the entire point and a paraphrase of it here would
-be exactly the failure Part 0 describes. **Part 0, *What goes on GitHub, and what stays off public hosts***, decides what
-belongs in a repository at all, private or public: your notes, outlines, slides and paper drafts
-do not, and they go to the lab's Google Drive instead. A repository with no remote may keep the
-writing already in it until it gets one; new writing goes to the Drive either way.
+be exactly the failure Part 0 describes. **Part 0, *What goes on GitHub, and what stays off
+public hosts***, decides what belongs in a repository at all; paper drafts, outlines and slides
+go to the lab's Google Drive.
 
 ## The mechanic
 
@@ -55,30 +54,35 @@ diff` already says what. If an agent drafts a message, check that the reason it 
 wrong reason is worse than none.
 
 **Then check it from a fresh clone.** The lab's private repositories get no CI (Part 1, rule 6),
-so nothing checks your work for you. Copy the standard's committed script, not your working
-copy of it, and make every shell script keep Unix line endings:
+so nothing checks your work for you. **Use Git Bash, not PowerShell, for everything in this
+step:** PowerShell's `>` writes a different encoding, and its `bash` is WSL, not Git Bash. From
+your repository's root, with the standard cloned beside it:
 
-```
-git -C <code-standard> show HEAD:templates/check-clean.sh > scripts/check-clean.sh
+```bash
+git clone https://github.com/sear-labs/code-standard ../code-standard
+mkdir -p scripts
+git -C ../code-standard show HEAD:templates/check-clean.sh > scripts/check-clean.sh
 echo '*.sh text eol=lf' >> .gitattributes
 ```
 
-A Windows working copy has CRLF line endings, and bash refuses to run them; the same trap catches
-any `.sh` you write for Slurm. Put at least one change through a pull request, and before you
-open or update it, run `bash scripts/check-clean.sh` and paste its last line into the pull
-request's description. Mark solver runs and long simulations `@pytest.mark.slow`, registering
-the marker in `pytest.ini` if the repository has one and in `pyproject.toml` if not; the check
-skips them. (In an R project, set `TEST_CMD` to your test command.) The check also lints. Name
-the rules it lints with in `pyproject.toml`, so the choice is yours and written down:
+Copy the committed script, not a working copy: a Windows checkout has CRLF line endings, and bash
+refuses them. The same trap catches any `.sh` you write for Slurm, which is what the
+`.gitattributes` line prevents. Then read the script's header comments; they say what it does
+and how to set it up, and this lesson does not repeat them.
 
-```
+Put at least one change through a pull request. Before you open or update it, or push straight
+to `main`, run `bash scripts/check-clean.sh` and paste its last line of output into the pull
+request's description. Mark solver runs and long simulations `@pytest.mark.slow` so the check
+skips them. In a Python project, name the lint rules in `pyproject.toml`, starting from the
+standard's set (`templates/README.md`) and adding more only after fixing what they find:
+
+```toml
 [tool.ruff.lint]
-select = ["E", "F", "I"]
+select = ["E4", "E7", "E9", "F"]
 ```
 
-Only lint errors that are new since the base branch turn it red, so an old repository is not
-blocked by its past. A fresh clone is where you find out what only worked because of a file on
-your machine.
+In an R project, set `TEST_CMD` to your test command. A fresh clone is where you find out what
+only worked because of a file on your machine.
 
 ## Deliverable
 
@@ -91,10 +95,10 @@ Repo URL plus the pasted `git check-ignore -v` output, and the pull request link
 - [ ] Searching the full history for your own credential variable names returns nothing
 - [ ] At least five commits whose messages state a reason
 - [ ] `git status` on a clean checkout is empty
-- [ ] No drafts, notes, outlines or slides in the repository or its history
-- [ ] A pull request whose description holds the last line of `check-clean.sh`, run before it was opened or updated
+- [ ] No paper drafts, outlines or slides in the current tree; if the history holds any, say so (they are dealt with at publication, Part 0)
+- [ ] A pull request whose description holds the last line of `check-clean.sh`'s output, reading PASS, run before it was opened or updated
 - [ ] `.gitattributes` sets `*.sh text eol=lf`
-- [ ] `pyproject.toml` names the lint rules under `[tool.ruff.lint] select`
+- [ ] In a Python project, the lint rules are named under `[tool.ruff.lint] select`
 - [ ] For each ignored path, one line on **why** it must stay out (licensed, personal, a credential, regenerable). An agent can write a `.gitignore`; deciding what is sensitive is yours
 
 ## Turning it in

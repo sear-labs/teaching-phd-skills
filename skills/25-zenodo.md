@@ -21,9 +21,10 @@ takes the idea. Ideas are rarely what gets taken; other groups have them in para
 a timestamped release shows is that you **executed** first, which usually protects the work
 better than hiding it.
 
-Public is the lab's default, and holding something back is a named exception your PI decides
-(Part 0, *What goes on GitHub, and what stays off public hosts*). A release is a public disclosure, so the decision comes
-before you tag, not after.
+Public is the lab's default, and holding something back is a named exception (Part 0, *What
+goes on GitHub, and what stays off public hosts*). Data that can't be public never goes; whether
+anything else is worth protecting is your PI's call. A release is a public disclosure, so these
+decisions come before you tag, not after.
 
 The part students get wrong is not the deposit — Zenodo's GitHub
 integration is close to one click — it is which of the two DOIs goes where, and getting that
@@ -53,15 +54,17 @@ restated here — go and read it before you deposit, not after.
 
 ## The mechanic
 
-1. Link the repo to Zenodo.
-2. **Decide what is held back, before you tag.** Go through Part 0's exceptions with your PI.
-   Each holdback gets a line in `DECISIONS.md` (Part 2c) saying what and why, never how it works.
-   If the repository's history holds drafts or anything else that should not be public, do not
-   rewrite that history: publish a fresh repository with clean history, and deposit that.
+1. **Decide what is held back, before anything else.** Go through Part 0's exceptions with your
+   PI. Each holdback gets a line in `DECISIONS.md` (Part 2c) saying what and why, never how it
+   works. If the repository's history holds drafts, do not rewrite it: tell your PI. A fresh
+   repository with clean history is published instead, and creating it and changing visibility
+   are the PI's (Part 0). Deposit whichever repository goes public.
+2. Link that repository to Zenodo.
 3. **Tag a release.** The deposit captures the tag, so tag something you would want a stranger to
-   run. If the repository becomes public for this release, that turns its CI on for the first
-   time: wait for it to pass on the commit you will tag (Part 5), because a deposited version
-   cannot be deleted, only superseded.
+   run. If the repository becomes public for this release, restore the push and pull-request
+   triggers in its `.github/workflows/ci.yml` (or copy the standard's template), then wait for CI
+   to pass on the commit you will tag (Part 5): a deposited version cannot be deleted, only
+   superseded.
 4. Collect both DOIs.
 5. Put each in the place the standard specifies.
 6. Verify `CITATION.cff` parses — GitHub shows a "Cite this repository" button when it does, and

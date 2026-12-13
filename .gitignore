@@ -16,7 +16,10 @@ WLSKeyinfo*
 *secret*
 *credentials*
 *token*
-!*tokeniz*
+!tokenizer*.py
+!tokenizer*.json
+!tokenizer.model
+!special_tokens_map.json
 service-account*.json
 
 # Canvas export artifacts (may contain student names)

@@ -23,7 +23,8 @@ costs an hour. Not writing it down costs a relationship.
 The [CRediT taxonomy](https://credit.niso.org/) — fourteen defined contributor roles, and the
 standard most journals now ask for directly. The [ICMJE authorship
 criteria](https://www.icmje.org/recommendations/browse/roles-and-responsibilities/defining-the-role-of-authors-and-contributors.html)
-for the four-part test of what makes someone an author rather than an acknowledgement. Both
+for the four-part test most journals apply; the lab's own test is in the credit module named
+below, and where a journal's is stricter, the journal's governs. Both
 define terms. Neither resolves your specific case, which is the point of the mechanic.
 
 ## Governing part
@@ -80,7 +81,8 @@ For a paper you are actually working on:
 
 ## Deliverable
 
-The statement, plus evidence it was circulated — a timestamp, a thread, a forwarded message.
+The statement, plus evidence it was circulated — a timestamp, a thread, a forwarded message —
+and the `DECISIONS.md` line recording the project type, quoted.
 
 ## Competency check
 
