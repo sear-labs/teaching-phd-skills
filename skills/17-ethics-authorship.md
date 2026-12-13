@@ -6,7 +6,7 @@ milestone: M4
 time: 3 hours
 prerequisites: none
 submit_as: text entry, CRediT-style, plus evidence it was circulated
-artifact: **A text-box entry**: everyone who touched the paper, what it builds on and whose that is, the project type, CRediT roles per person with a degree where shared, any AI tools and who directed them, author vs. acknowledgement with reasons, the order, the corresponding author, and the repository's Contributions section — plus proof you circulated it
+artifact: **A written entry**: everyone who touched the paper, what it builds on and whose that is, the project type, CRediT roles per person with a degree where shared, any AI tools and who directed them, author vs. acknowledgement with reasons, the order, the corresponding author, and the repository's Contributions section — plus proof you circulated it
 ---
 
 ## Why this exists
@@ -98,14 +98,7 @@ and the `DECISIONS.md` line recording the project type, quoted.
 - [ ] The repository's Contributions section written, agreeing with the paper's statement, with no student named without agreement and no ID numbers
 - [ ] Evidence of circulation
 
-## Turning it in
+## Handing it in
 
-Submit it to the **S17 · Research ethics and authorship** assignment in Canvas. It is its own assignment, worth
-50 points: 40 for the competency check above and 10 for the text-box write-up.
-**45 or better and you hold the skill permanently**; it does not repeat in a later
-semester. Below 45 the points still count toward the course, and you can try the skill
-again in a later week. If the work is also part of your week, mention it in that
-week's research log as well.
-
-- **In the text box:** who you nearly left off, and why you nearly did.
-- **You hand in:** **A text-box entry**: everyone who touched the paper, what it builds on and whose that is, the project type, CRediT roles per person with a degree where shared, any AI tools and who directed them, author vs. acknowledgement with reasons, the order, the corresponding author, and the repository's Contributions section — plus proof you circulated it
+- **Write-up:** who you nearly left off, and why you nearly did.
+- **You hand in:** **A written entry**: everyone who touched the paper, what it builds on and whose that is, the project type, CRediT roles per person with a degree where shared, any AI tools and who directed them, author vs. acknowledgement with reasons, the order, the corresponding author, and the repository's Contributions section — plus proof you circulated it

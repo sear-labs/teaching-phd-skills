@@ -54,14 +54,7 @@ Overleaf link or zipped TeX source showing the claim sentence and the topic sent
 - [ ] Each topic sentence traceable to the claim in one step
 - [ ] Any section that failed the test is named, with the resolution stated
 
-## Turning it in
+## Handing it in
 
-Submit it to the **S15 · IMRAD structure** assignment in Canvas. It is its own assignment, worth
-50 points: 40 for the competency check above and 10 for the text-box write-up.
-**45 or better and you hold the skill permanently**; it does not repeat in a later
-semester. Below 45 the points still count toward the course, and you can try the skill
-again in a later week. If the work is also part of your week, mention it in that
-week's research log as well.
-
-- **In the text box:** the claim sentence, and what you had to change after writing it.
+- **Write-up:** the claim sentence, and what you had to change after writing it.
 - **You hand in:** An **Overleaf link** or **zipped TeX source**: one contribution-claim sentence, and one topic sentence for every IMRAD section, each traceable to the claim in one step

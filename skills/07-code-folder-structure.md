@@ -107,14 +107,7 @@ formulation-to-code map, the assumptions list, the decisions log, and the two st
 - [ ] Two places the standard is stricter than Wilson et al., identified and explained
 - [ ] One file whose tier was a judgement call (raw or derived? `src/` or notebook?), with the reason you put it where you did
 
-## Turning it in
+## Handing it in
 
-Submit it to the **S07 · Preparing code: yours or inherited** assignment in Canvas. It is its own assignment, worth
-50 points: 40 for the competency check above and 10 for the text-box write-up.
-**45 or better and you hold the skill permanently**; it does not repeat in a later
-semester. Below 45 the points still count toward the course, and you can try the skill
-again in a later week. If the work is also part of your week, mention it in that
-week's research log as well.
-
-- **In the text box:** what you found that you, or whoever wrote the code, had forgotten was there.
+- **Write-up:** what you found that you, or whoever wrote the code, had forgotten was there.
 - **You hand in:** A **repo URL** plus **one paragraph** on what you changed and what you deliberately left alone, a **formulation-to-code map**, a list of what the code **assumes** that the formulation does not say, the **decisions log** with your lines in it, and the **two places** you found the standard stricter than Wilson et al.

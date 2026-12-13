@@ -63,15 +63,8 @@ Repo URL.
 - [ ] Tables have header rows and are not images
 - [ ] Body text contrast measured at 4.5:1 or better, with the measurement stated
 
-## Turning it in
+## Handing it in
 
-Submit it to the **S19 · Accessibility of notebooks and figures** assignment in Canvas. It is its own assignment, worth
-50 points: 40 for the competency check above and 10 for the text-box write-up.
-**45 or better and you hold the skill permanently**; it does not repeat in a later
-semester. Below 45 the points still count toward the course, and you can try the skill
-again in a later week. If the work is also part of your week, mention it in that
-week's research log as well.
-
-- **In the text box:** how long the alt text actually took, and your estimate of what retrofitting your whole
+- **Write-up:** how long the alt text actually took, and your estimate of what retrofitting your whole
 repo would cost.
 - **You hand in:** A **repo URL** — alt text naming the trend on every figure, no skipped heading levels, nothing encoded by colour alone, and a measured contrast ratio

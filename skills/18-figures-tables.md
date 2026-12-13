@@ -55,14 +55,7 @@ PDF showing before, after, and the caption.
 - [ ] Colour is never the only channel carrying meaning
 - [ ] Every plotted series is named in the caption
 
-## Turning it in
+## Handing it in
 
-Submit it to the **S18 · Figure and table design** assignment in Canvas. It is its own assignment, worth
-50 points: 40 for the competency check above and 10 for the text-box write-up.
-**45 or better and you hold the skill permanently**; it does not repeat in a later
-semester. Below 45 the points still count toward the course, and you can try the skill
-again in a later week. If the work is also part of your week, mention it in that
-week's research log as well.
-
-- **In the text box:** what the first version was hiding.
+- **Write-up:** what the first version was hiding.
 - **You hand in:** A **PDF** showing the figure before, after, and converted to greyscale, with a caption that makes sense to someone who has read no body text

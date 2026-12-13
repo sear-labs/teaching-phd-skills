@@ -69,14 +69,7 @@ PDF, within the document's stated page limit.
 - [ ] Intellectual merit traceable to the *Literature review and gap-finding* gap statement
 - [ ] Each research question stated with the answer you expect, before any result supports it
 
-## Turning it in
+## Handing it in
 
-Submit it to the **S27 · Proposal writing fragments** assignment in Canvas. It is its own assignment, worth
-50 points: 40 for the competency check above and 10 for the text-box write-up.
-**45 or better and you hold the skill permanently**; it does not repeat in a later
-semester. Below 45 the points still count toward the course, and you can try the skill
-again in a later week. If the work is also part of your week, mention it in that
-week's research log as well.
-
-- **In the text box:** which document, and what you had to cut to fit the limit.
+- **Write-up:** which document, and what you had to cut to fit the limit.
 - **You hand in:** A **PDF within a real document's stated page limit**: project summary under the headings that document requires, with each research question and the answer you expect, and an impact section naming an activity, an audience, and how you would measure it

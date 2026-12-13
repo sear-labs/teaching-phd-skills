@@ -21,56 +21,17 @@ at a far higher level.
 - **Arithmetic.** The calculations under PhD work are no longer simple arithmetic. They are
   advanced mathematics, computational work and physical experiments.
 
-The course has four kinds of assignment. You are not expected to do all of them, or even most.
+Twenty-eight lessons, grouped below into six milestones. Pick one, read the lesson, do it
+**on your own dissertation work**, and hand in what it asks for. Each is passed against the
+checklist at the end of its lesson. A milestone is finished when you can pass every skill in
+it; there is nothing else to pass.
 
-| Assignment | Each | Offered | |
-|---|---|---|---|
-| **Weekly Research Log** | 50 | 15 weeks | 750 |
-| **Research Skills**, S01–S28 | 50 | 28 skills | 1,400 |
-| **Semester Reflection** | 100 | once | 100 |
-| **Presentation** | 100 | once | 100 |
+Twenty-eight skills take three to four semesters at a steady pace, which puts you finished
+around the time you are proposing.
 
-**Aim for 1,000 points.** At the end of the semester the total is what decides pass or fail. A
-log every week plus the reflection and the presentation is 950; one skill on top of that is
-1,000. Canvas shows a percentage of everything offered, 2,350 points; ignore it and look at your
-points.
-
-### The weekly research log (50 points)
-
-One entry a week, about what you actually did. It has five parts, 10 points each:
-
-1. **Reflection** on the week and how it built your reading, writing and arithmetic.
-2. **Reading:** an annotated bibliography of what you read this week.
-3. **Writing:** samples of what you are writing. Rough drafts are fine.
-4. **Arithmetic:** a summary of the experiments you ran, simulations you ran, data you analyzed.
-5. **Supporting material:** the files, links, figures and output that back the entry up.
-
-### The skills (50 points each)
-
-Twenty-eight lessons, grouped below into six milestones. Each skill is its own assignment in
-Canvas, titled with its number and name (**S06 · Git and GitHub**). Pick one, read the lesson,
-do it **on your own dissertation work**, and submit it. It is graded 40 points against the
-lesson's competency check and 10 for the text-box write-up.
-
-**45 or better and you hold the skill permanently**; you never repeat it, not this semester and
-not in year four. Below 45 the points still count toward the course, and you can try that skill
-again in a later week. A milestone is finished when you hold every skill in it. There is no
-milestone assignment.
-
-The skill work is often part of your week anyway. If it is, mention it in that week's log too.
-
-Twenty-eight skills take three to four semesters at a steady pace, which puts you finished around
-the time you are proposing.
-
-### The semester reflection and the presentation (100 points each)
-
-One reflection at the end of the semester, looking back across your logs and skills: what you
-can now do in reading, writing and arithmetic that you could not do when the semester
-started, and
-what comes next. One presentation of your research to the group.
-
-Every lesson ends with a **Turning it in** section that spells out what goes in the text box and
-what to attach for that skill.
+Every lesson ends with a **Handing it in** section: what to write about it and what to
+attach. How the work is submitted and graded belongs to the course you take it in, and the
+course says so.
 
 ### Two rules
 
@@ -147,7 +108,7 @@ Say that instead of the phrase. It is more impressive, and it is true.
 
 | Skill | Channel | Turn in as |
 |---|---|---|
-| [Reading and critiquing papers](../skills/10-critiquing-papers.md) | reading | 300–500 words in the text box |
+| [Reading and critiquing papers](../skills/10-critiquing-papers.md) | reading | 300–500 words |
 | [Literature review and gap-finding](../skills/11-lit-review-gap.md) | reading | three candidate axes, the map, the gap |
 | [Logic and its failures](../skills/12-logic-and-fallacies.md) | reading | three worked examples |
 | [Claim, reason, evidence](../skills/13-claim-reason-evidence.md) | writing | one page |
@@ -219,7 +180,7 @@ claim about how much future people matter; this is the page about that sort of t
 optional and belongs to no milestone. Solve the smallest version of your problem by hand,
 reproduce it in a spreadsheet, then switch your full model down until it has to agree. It is how
 this lab checks a model, including one an AI wrote for you. Best done before you build anything
-large; if you do it, it goes in that week's research log.
+large.
 
 ## If you are brand new
 

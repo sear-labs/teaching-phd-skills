@@ -62,14 +62,7 @@ Repo URL plus your partner's signed reproduction log.
 - [ ] README updated in response
 - [ ] One sentence on why the tolerance is the right size for **this** result: what decision would change if the number moved by more than that
 
-## Turning it in
+## Handing it in
 
-Submit it to the **S08 · Reproducible environments** assignment in Canvas. It is its own assignment, worth
-50 points: 40 for the competency check above and 10 for the text-box write-up.
-**45 or better and you hold the skill permanently**; it does not repeat in a later
-semester. Below 45 the points still count toward the course, and you can try the skill
-again in a later week. If the work is also part of your week, mention it in that
-week's research log as well.
-
-- **In the text box:** what your partner could not do without asking you.
+- **Write-up:** what your partner could not do without asking you.
 - **You hand in:** A **repo URL** plus your partner's **reproduction log, signed by them** — what they ran, what broke, what they had to guess, and whether the figure reproduced

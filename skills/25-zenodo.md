@@ -91,14 +91,7 @@ Zenodo record URL.
 - [ ] Anything held back has a `DECISIONS.md` line saying what, why and who decided, and nothing about how it works
 - [ ] One sentence on when you are releasing relative to the paper, and why then
 
-## Turning it in
+## Handing it in
 
-Submit it to the **S25 · Deposit and DOI** assignment in Canvas. It is its own assignment, worth
-50 points: 40 for the competency check above and 10 for the text-box write-up.
-**45 or better and you hold the skill permanently**; it does not repeat in a later
-semester. Below 45 the points still count toward the course, and you can try the skill
-again in a later week. If the work is also part of your week, mention it in that
-week's research log as well.
-
-- **In the text box:** which DOI you would have used in the paper before reading the standard.
+- **Write-up:** which DOI you would have used in the paper before reading the standard.
 - **You hand in:** A **Zenodo record URL** — a tagged release archived, both DOIs placed where the standard says, and a `CITATION.cff` that parses

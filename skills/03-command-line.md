@@ -64,14 +64,7 @@ retrieved from the remote machine.
 - [ ] A job that survived a disconnection, with evidence it did — the submission, then the output
 - [ ] The log read, with one line quoted that you had to look up
 
-## Turning it in
+## Handing it in
 
-Submit it to the **S03 · The command line and a remote machine** assignment in Canvas. It is its own assignment, worth
-50 points: 40 for the competency check above and 10 for the text-box write-up.
-**45 or better and you hold the skill permanently**; it does not repeat in a later
-semester. Below 45 the points still count toward the course, and you can try the skill
-again in a later week. If the work is also part of your week, mention it in that
-week's research log as well.
-
-- **In the text box:** what you ran remotely, and what broke the first time.
+- **Write-up:** what you ran remotely, and what broke the first time.
 - **You hand in:** A **pasted terminal transcript** (not a screenshot — it must be searchable) plus the **output file** you pulled back off the remote machine

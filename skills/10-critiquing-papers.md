@@ -5,8 +5,8 @@ tier: year 1-2
 milestone: M3
 time: 3 hours
 prerequisites: none
-submit_as: 300-500 words in the text box
-artifact: **300–500 words in the text box**: the paper's claim quoted verbatim with a locator, the load-bearing assumption named, the gap between claimed and shown, and one alternative with its cost
+submit_as: 300-500 words
+artifact: **300–500 words**: the paper's claim quoted verbatim with a locator, the load-bearing assumption named, the gap between claimed and shown, and one alternative with its cost
 ---
 
 ## Why this exists
@@ -46,7 +46,7 @@ under.
 
 ## Deliverable
 
-300–500 words in the text box.
+300–500 words.
 
 ## Competency check
 
@@ -55,14 +55,7 @@ under.
 - [ ] The gap between what is claimed and what is shown is stated explicitly
 - [ ] A specific alternative is proposed, with its cost
 
-## Turning it in
+## Handing it in
 
-Submit it to the **S10 · Reading and critiquing papers** assignment in Canvas. It is its own assignment, worth
-50 points: 40 for the competency check above and 10 for the text-box write-up.
-**45 or better and you hold the skill permanently**; it does not repeat in a later
-semester. Below 45 the points still count toward the course, and you can try the skill
-again in a later week. If the work is also part of your week, mention it in that
-week's research log as well.
-
-- **In the text box:** this is the entry.
-- **You hand in:** **300–500 words in the text box**: the paper's claim quoted verbatim with a locator, the load-bearing assumption named, the gap between claimed and shown, and one alternative with its cost
+- **Write-up:** the 300–500 words are the write-up.
+- **You hand in:** **300–500 words**: the paper's claim quoted verbatim with a locator, the load-bearing assumption named, the gap between claimed and shown, and one alternative with its cost
