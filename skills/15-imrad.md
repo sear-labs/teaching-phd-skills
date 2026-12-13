@@ -5,8 +5,8 @@ tier: year 2
 milestone: M4
 time: 3 hours
 prerequisites: none
-submit_as: Overleaf link
-artifact: An **Overleaf link**: one contribution-claim sentence, and one topic sentence for every IMRAD section, each traceable to the claim in one step
+submit_as: Overleaf link or zipped TeX source
+artifact: An **Overleaf link** or **zipped TeX source**: one contribution-claim sentence, and one topic sentence for every IMRAD section, each traceable to the claim in one step
 ---
 
 ## Why this exists
@@ -44,7 +44,7 @@ than after drafting twelve pages is the entire return on this exercise.
 
 ## Deliverable
 
-Overleaf link showing the claim sentence and the topic sentences, in the target template.
+Overleaf link or zipped TeX source showing the claim sentence and the topic sentences, in the target template.
 
 ## Competency check
 
@@ -64,4 +64,4 @@ again in a later week. If the work is also part of your week, mention it in that
 week's research log as well.
 
 - **In the text box:** the claim sentence, and what you had to change after writing it.
-- **You hand in:** An **Overleaf link**: one contribution-claim sentence, and one topic sentence for every IMRAD section, each traceable to the claim in one step
+- **You hand in:** An **Overleaf link** or **zipped TeX source**: one contribution-claim sentence, and one topic sentence for every IMRAD section, each traceable to the claim in one step

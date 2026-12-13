@@ -19,7 +19,7 @@ your code on their machine and got your number.**
 
 | Skill | Channel | Turn in as |
 |---|---|---|
-| Git and GitHub | arithmetic | repo URL + git check-ignore -v output |
+| Git and GitHub | arithmetic | repo URL + git check-ignore -v output + PR link |
 | Preparing code: yours or inherited | arithmetic | repo URL + change paragraph, formulation map, assumptions |
 | Reproducible environments | arithmetic | repo URL + partner's signed reproduction log |
 | CLI agents and Claude Code | arithmetic | transcript excerpt + accepted diff |

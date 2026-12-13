@@ -5,8 +5,8 @@ tier: year 1
 milestone: M1
 time: 4 hours
 prerequisites: 15-imrad, 16-citation-verification
-submit_as: Overleaf link plus compiled PDF
-artifact: An **Overleaf share link** plus the **compiled PDF**, in the official template of the document you are writing toward, zero errors
+submit_as: Overleaf link or zipped TeX source, plus compiled PDF
+artifact: An **Overleaf share link** or a **zip of the TeX source** (`.tex`, `.bib` and the template's class files), plus the **compiled PDF**, in the official template of the document you are writing toward, zero errors
 ---
 
 ## Why this exists
@@ -26,9 +26,16 @@ bibliography at the scale of a real paper, both of which are below.
 
 ## Governing part
 
-None.
+None for the document itself. Where the draft lives is Part 0, *What goes on GitHub, and what stays off public hosts*: the
+lab's Google Drive or Overleaf, not a code repository. On Overleaf, leave its GitHub sync off
+for a paper. The code repository points
+to the paper once it is published.
 
 ## The mechanic
+
+**The skill is TeX, not the editor.** Overleaf compiles in the browser. A local TeX
+installation (MiKTeX or TeX Live), with an AI assistant writing and compiling the `.tex` files,
+is equivalent and cheaper than Overleaf's paid tiers; zip the folder that compiles to hand it in.
 
 1. **The official template of the document you are writing toward**: a journal's, a
    conference's, or the university's thesis template, downloaded from its source and named in
@@ -45,7 +52,7 @@ None.
 
 ## Deliverable
 
-Overleaf link plus the compiled PDF.
+Overleaf link or zipped TeX source, plus the compiled PDF.
 
 ## Competency check
 
@@ -65,4 +72,4 @@ again in a later week. If the work is also part of your week, mention it in that
 week's research log as well.
 
 - **In the text box:** which template, and how far over or under the limit you landed.
-- **You hand in:** An **Overleaf share link** plus the **compiled PDF**, in the official template of the document you are writing toward, zero errors
+- **You hand in:** An **Overleaf share link** or a **zip of the TeX source** (`.tex`, `.bib` and the template's class files), plus the **compiled PDF**, in the official template of the document you are writing toward, zero errors

@@ -65,7 +65,8 @@ Not a copy, not a sample.
    in `DECISIONS.md` at the repository root, one line each:
    `YYYY-MM-DD — <decision> — <why, one clause> — <who decided>`. On inherited code, read it
    before you change anything: it is where you find out which of the things that look wrong
-   were chosen on purpose. If there is no log, that is a finding; start one. Every decision you
+   were chosen on purpose. If there is no log, that is a finding; start one from the standard's
+   `templates/DECISIONS.md`, which also shows the credit and holdback lines the standard asks for. Every decision you
    made in steps 1–3 gets a line: something you changed, something you left alone, an
    assumption you turned into a parameter. Lines are never rewritten; a reversal is a new line
    citing the date of the one it changes. For example:

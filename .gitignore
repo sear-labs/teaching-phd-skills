@@ -1,9 +1,26 @@
 # Credentials — never commit. Rotate, do not amend, if one lands here.
+# Compared with the code standard's gitignore-starter on 2026-12-12; its
+# credential patterns are all here. Its data, results, model and solver blocks
+# are left out: this repository has none of those.
 .env
-*.token
-*_token
+.env.*
+!.env.example
+*.lic
+gamslice*.txt
+*license.dat
+*licence.dat
+WLSKeyinfo*
+*.pem
+*.key
+*_key*
 *secret*
-gurobi.lic
+*credentials*
+*token*
+!tokenizer*.py
+!tokenizer*.json
+!tokenizer.model
+!special_tokens_map.json
+service-account*.json
 
 # Canvas export artifacts (may contain student names)
 records/*.csv
@@ -17,19 +34,40 @@ exemplars/_pending/
 # Never commit these, not even redacted -- git history is permanent.
 resumes/
 
+# Personal exports: never versioned, never published
+Social Media/
+takeout*/
+*Takeout*
+facebook-*/
+instagram-*/
+mydata~*.zip
+Basic_LinkedInDataExport*
+
 # Python
 __pycache__/
-*.pyc
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
 .venv/
 venv/
+
+# Editor backups
+*.bak
+*.orig
+*~
 
 # OS
 Thumbs.db
 .DS_Store
+desktop.ini
 
 # Editors
 .vscode/
 .idea/
+
+# Session kickoff briefs: kept out of git, and not copied to the Drive either.
+KICKOFF.md
 
 # Code-trial handoffs and candidate responses. A labmate's unpublished research
 # code and a candidate's work: neither belongs in a PUBLIC repository.
