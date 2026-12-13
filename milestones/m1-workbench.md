@@ -26,7 +26,7 @@ have not. The checking habit is the thing, and it does not arrive on its own.
 | Spreadsheet discipline | arithmetic | .xlsx plus annotation |
 | Notebooks and AI assistance | arithmetic | notebook link plus verification table |
 | The command line and a remote machine | arithmetic | terminal transcript plus retrieved output |
-| LaTeX and Overleaf | writing | Overleaf link plus compiled PDF |
+| LaTeX and Overleaf | writing | Overleaf link or zipped TeX source, plus compiled PDF |
 | Sanity checks and orders of magnitude | arithmetic | text entry |
 
 ### Order

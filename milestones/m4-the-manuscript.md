@@ -22,7 +22,7 @@ weekly research log, and the work is shared rather than doubled.
 
 | Skill | Channel | Turn in as |
 |---|---|---|
-| IMRAD structure | writing | Overleaf link |
+| IMRAD structure | writing | Overleaf link or zipped TeX source |
 | Reference manager and citation verification | reading | table plus updated draft |
 | Research ethics and authorship | writing | CRediT statement plus evidence circulated |
 | Figure and table design | writing | PDF: before, after, standalone caption |

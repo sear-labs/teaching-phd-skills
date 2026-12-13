@@ -8,3 +8,5 @@ One line per decision, in the format of the lab code standard, Part 2c: date, de
 2026-12-11 — Retitle 07, 25 and 28 (Preparing code: yours or inherited; Deposit and DOI; Mentoring and handing off work) — the old titles named one application of each skill — Jones
 2026-12-12 — Keep the curriculum's written material in this repository — teaching repositories are the standard's exception to writing living in the lab Drive, because the writing is the product — Jones
 2026-12-12 — Skill 06 teaches a check from a fresh clone, with the result in a pull request, instead of CI — GitHub Actions minutes are unpaid, so they do not run on private repositories, so students' repositories get no CI — Jones
+2026-12-13 — Part 1 rule 6 applies to this teaching repository: a smoke test that rebuilds the curriculum page, run by CI because the repository is public — the rule has no exemption for teaching repositories — Jones
+2026-12-13 — Skills 04 and 15 accept zipped TeX source compiled locally as well as an Overleaf link — the skill is TeX, and a local build with an AI assistant is equivalent and cheaper — Jones

@@ -100,7 +100,7 @@ result against something you knew independently.
 | [Spreadsheet discipline](../skills/01-spreadsheet-discipline.md) | arithmetic | `.xlsx` plus annotation |
 | [Notebooks and AI assistance](../skills/02-notebooks-and-ai.md) | arithmetic | notebook link plus verification table |
 | [The command line and a remote machine](../skills/03-command-line.md) | arithmetic | terminal transcript plus retrieved output |
-| [LaTeX and Overleaf](../skills/04-latex-overleaf.md) | writing | Overleaf link plus compiled PDF |
+| [LaTeX and Overleaf](../skills/04-latex-overleaf.md) | writing | Overleaf link or zipped TeX source, plus compiled PDF |
 | [Sanity checks and orders of magnitude](../skills/05-sanity-checks.md) | arithmetic | text entry |
 
 **Take the command line before M2** — skills 06 and 09 both assume it.
@@ -161,7 +161,7 @@ same draft.
 
 | Skill | Channel | Turn in as |
 |---|---|---|
-| [IMRAD structure](../skills/15-imrad.md) | writing | Overleaf link |
+| [IMRAD structure](../skills/15-imrad.md) | writing | Overleaf link or zipped TeX source |
 | [Citation verification](../skills/16-citation-verification.md) | reading | table plus updated draft |
 | [Research ethics and authorship](../skills/17-ethics-authorship.md) | writing | CRediT statement plus evidence circulated |
 | [Figure and table design](../skills/18-figures-tables.md) | writing | PDF: before, after, caption |
