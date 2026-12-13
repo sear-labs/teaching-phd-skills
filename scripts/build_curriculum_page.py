@@ -267,7 +267,8 @@ def main():
         sections="\n".join(sections),
     )
     OUT.write_text(page, encoding="utf-8")
-    print(f"wrote {OUT.relative_to(REPO)}  ({len(skills)} skills, "
+    shown = OUT.relative_to(REPO) if OUT.is_relative_to(REPO) else OUT
+    print(f"wrote {shown}  ({len(skills)} skills, "
           f"{len(milestones)} milestones, {len(page):,} bytes)")
 
 
